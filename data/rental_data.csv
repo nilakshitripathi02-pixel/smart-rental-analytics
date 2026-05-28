@@ -1,0 +1,1012 @@
+﻿City,Location,Rent,BHK,Furnishing,OccupancyType,Deposit,Parking,GatedSociety,NearestMetro
+Bengaluru,Channasandra,21000,2 BHK,Furnished,Single Room,42000,Yes,Yes,KR Puram Metro
+Hyderabad,Kondapur,10000,2 BHK,Semi Furnished,Double Sharing,20000,No,Yes,Raidurg Metro
+Mumbai,Andheri West,30000,3 BHK,Furnished,Single Room,60000,Yes,Yes,DN Nagar Metro
+Hyderabad,Kondapur,17500,3 BHK,Furnished,Single Room,35000,Yes,Yes,HITEC City Metro
+Bengaluru,Whitefield,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Whitefield Metro
+Bengaluru,Krishnarajapuram,9000,3 BHK,Semi Furnished,Double Sharing,18000,No,No,KR Puram Metro
+Ahmedabad,Sola,8000,3 BHK,Furnished,Double Sharing,16000,No,Yes,Thaltej Metro
+Noida,Sector 62,8000,3 BHK,Semi Furnished,Double Sharing,16000,No,Yes,Noida Electronic City Metro
+Bengaluru,Bellandur,7000,3 BHK,Semi Furnished,Double Sharing,14000,No,Yes,Bellandur Metro
+Noida,Sector 62,10000,3 BHK,Semi Furnished,Single Room,20000,No,Yes,Noida Electronic City Metro
+Delhi,Sector 43,22500,3 BHK,Furnished,Single Room,45000,Yes,Yes,Sector 42-43 Metro
+Ghaziabad,Indirapuram,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Noida Electronic City Metro
+Ghaziabad,Siddharth Vihar,12500,2 BHK,Furnished,Single Room,25000,Yes,Yes,Shaheed Sthal Metro
+Bengaluru,Banashankari,13500,2 BHK,Semi Furnished,Single Room,27000,No,No,Banashankari Metro
+Mumbai,Lower Parel,15000,3 BHK,Furnished,Single Room,30000,Yes,Yes,Lower Parel Station
+Bengaluru,HSR Layout,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,HSR Layout Metro
+Noida,Sector 62,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Noida Electronic City Metro
+Mumbai,Thane West,12000,3 BHK,Furnished,Single Room,24000,Yes,Yes,Thane Station
+Noida,Sector 32,10000,3 BHK,Semi Furnished,Double Sharing,20000,Yes,Yes,Wave City Center Metro
+Mumbai,Matunga,18000,2 BHK,Unfurnished,Single Room,36000,No,No,Matunga Road Station
+Pune,Wakad,10000,3 BHK,Furnished,Single Room,20000,Yes,Yes,PCMC Metro
+Noida,Greater Noida West,11000,2 BHK,Furnished,Single Room,22000,Yes,Yes,Noida Sector 52 Metro
+Pune,Pimpri,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,PCMC Metro
+Hyderabad,Financial District,19400,3 BHK,Furnished,Single Room,38800,Yes,Yes,Raidurg Metro
+Bengaluru,Marathahalli,8000,3 BHK,Furnished,Double Sharing,16000,No,Yes,Marathahalli Metro
+Hyderabad,Peeramcheru,10500,2 BHK,Furnished,Single Room,21000,Yes,Yes,Raidurg Metro
+Mumbai,Kanjurmarg East,32000,3 BHK,Furnished,Single Room,64000,Yes,Yes,Kanjurmarg Station
+Chennai,Alwarpet,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Teynampet Metro
+Bengaluru,Bommanahalli,18000,3 BHK,Furnished,Single Room,54000,Yes,Yes,Bommanahalli Metro
+Delhi,Malviya Nagar,11500,3 BHK,Furnished,Single Room,23000,No,Yes,Malviya Nagar Metro
+Chennai,Pammal,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Airport Metro
+Noida,Sector 76,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Sector 76 Metro
+Mumbai,Taloja,7000,3 BHK,Unfurnished,Double Sharing,14000,No,Yes,Pendhar Metro
+Mumbai,Kurla West,18000,2 BHK,Furnished,Single Room,36000,No,No,Kurla Station
+Ahmedabad,Prahladnagar,8500,3 BHK,Semi Furnished,Double Sharing,17000,Yes,Yes,Vastrapur Metro
+Noida,Sector 137,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Sector 137 Metro
+Hyderabad,HITEC City,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,HITEC City Metro
+Noida,Sector 132,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 137 Metro
+Noida,Sector 168,14000,3 BHK,Furnished,Single Room,28000,Yes,Yes,Noida Sector 142 Metro
+Mumbai,Goregaon East,28000,2 BHK,Furnished,Single Room,56000,Yes,Yes,Goregaon Station
+Noida,Sector 66,8000,3 BHK,Furnished,Double Sharing,16000,No,Yes,Noida Sector 62 Metro
+Chennai,Sholinganallur,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Sholinganallur Metro
+Pune,Baner,8000,3 BHK,Semi Furnished,Double Sharing,16000,No,Yes,Balewadi Metro
+Bengaluru,Sarjapur Road,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Bellandur Metro
+Delhi,Sector 40,23000,2 BHK,Furnished,Single Room,46000,Yes,Yes,HUDA City Centre Metro
+Delhi,Sector 27,10000,3 BHK,Semi Furnished,Single Room,20000,No,Yes,MG Road Metro
+Noida,Sector 142,13000,2 BHK,Furnished,Single Room,26000,Yes,Yes,Sector 142 Metro
+Pune,Ganga Dham,6600,3 BHK,Semi Furnished,Double Sharing,13200,No,Yes,Swargate Metro
+Bengaluru,Church Street,11000,3 BHK,Semi Furnished,Single Room,22000,No,No,MG Road Metro
+Bengaluru,Marathahalli,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Bellandur Metro
+Bengaluru,Indiranagar,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Indiranagar Metro
+Delhi,Sector 45,11000,3 BHK,Furnished,Single Room,22000,No,Yes,HUDA City Centre Metro
+Pune,Hadapsar,10000,3 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Hadapsar Metro
+Hyderabad,Pragathi Nagar,35000,2 BHK,Furnished,Single Room,105000,No,No,JNTU Metro
+Hyderabad,Kondapur,20000,2 BHK,Furnished,Single Room,40000,No,Yes,HITEC City Metro
+Kochi,Kakkanad,10000,3 BHK,Furnished,Single Room,10000,No,No,Infopark Metro
+Mumbai,Andheri East,20000,2 BHK,Furnished,Single Room,40000,No,No,Andheri Metro
+Bengaluru,Hoskote,10000,3 BHK,Semi Furnished,Single Room,10000,No,No,Whitefield Metro
+Hyderabad,Gachibowli,10500,3 BHK,Semi Furnished,Double Sharing,17000,No,No,Raidurg Metro
+Delhi,Saket,90000,3 BHK,Unfurnished,Single Room,180000,Yes,No,Malviya Nagar Metro
+Chennai,Velachery,8500,3 BHK,Furnished,Single Room,8500,No,No,Velachery Metro
+Ahmedabad,Bodakdev,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Thaltej Metro
+Bengaluru,Koramangala,20000,2 BHK,Furnished,Single Room,40000,No,No,MG Road Metro
+Mumbai,Juinagar,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Juinagar Metro
+Hyderabad,KPHB,10000,2 BHK,Furnished,Single Room,10000,No,No,KPHB Colony Metro
+Pune,Hinjewadi,11000,2 BHK,Furnished,Single Room,22000,No,No,Hinjewadi Metro
+Delhi,Sector 52,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,HUDA City Centre Metro
+Bengaluru,Akshayanagar,32000,3 BHK,Furnished,Single Room,300000,Yes,Yes,Jayadeva Metro
+Hyderabad,Madhapur,12000,2 BHK,Semi Furnished,Double Sharing,12000,No,No,Raidurg Metro
+Bengaluru,Hennur,6000,2 BHK,Semi Furnished,Double Sharing,6000,No,No,Nagawara Metro
+Bengaluru,BTM 1st Stage,15000,2 BHK,Semi Furnished,Single Room,30000,No,No,RV Road Metro
+Pune,Hinjewadi Phase 3,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Hinjewadi Metro
+Bengaluru,Electronic City,8000,3 BHK,Semi Furnished,Single Room,16000,No,Yes,Electronic City Metro
+Pune,Hinjewadi,15000,2 BHK,Furnished,Single Room,30000,No,No,Hinjewadi Metro
+Mumbai,Lower Parel,18000,2 BHK,Furnished,Double Sharing,36000,No,No,Lower Parel Metro
+Bengaluru,East Taluq,16500,3 BHK,Furnished,Single Room,15000,Yes,Yes,Baiyappanahalli Metro
+Bengaluru,Harlur,30000,2 BHK,Semi Furnished,Single Room,100000,Yes,Yes,Bellandur Metro
+Pune,Kothrud,10000,2 BHK,Furnished,Double Sharing,20000,No,No,Vanaz Metro
+Bengaluru,Indiranagar,19000,2 BHK,Furnished,Single Room,38000,No,No,Indiranagar Metro
+Pune,Viman Nagar,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Ramwadi Metro
+Noida,Sector 137,18000,3 BHK,Furnished,Single Room,36000,Yes,Yes,Sector 137 Metro
+Bengaluru,BTM 2nd Stage,35000,2 BHK,Furnished,Single Room,70000,No,No,RV Road Metro
+Bengaluru,Akshayanagar,22000,3 BHK,Furnished,Single Room,62500,Yes,Yes,Jayadeva Metro
+Bengaluru,Domlur,22000,3 BHK,Furnished,Single Room,44000,Yes,Yes,Indiranagar Metro
+Mumbai,Andheri,15000,2 BHK,Furnished,Double Sharing,30000,No,No,Andheri Metro
+Noida,Sector 143,18000,3 BHK,Semi Furnished,Single Room,18000,No,Yes,Sector 143 Metro
+Pune,Kothrud,12000,3 BHK,Furnished,Single Room,12000,No,No,Vanaz Metro
+Bengaluru,Whitefield,18000,3 BHK,Furnished,Single Room,36000,Yes,Yes,Whitefield Metro
+Mumbai,Chembur,40000,3 BHK,Furnished,Single Room,80000,Yes,Yes,Chembur Metro
+Bengaluru,Whitefield,15000,3 BHK,Furnished,Single Room,30000,No,No,Seetharampalya Metro
+Pune,Erandwane,6000,3 BHK,Furnished,Single Room,18000,No,No,Nal Stop Metro
+Mumbai,Jogeshwari East,20000,3 BHK,Furnished,Single Room,40000,No,No,Jogeshwari Metro
+Pune,Balewadi,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,Yes,Balewadi Metro
+Pune,Moshi,11000,2 BHK,Furnished,Single Room,15000,Yes,Yes,PCMC Metro
+Hyderabad,Madhapur,18300,3 BHK,Semi Furnished,Single Room,36600,Yes,Yes,Raidurg Metro
+Mumbai,Andheri West,15000,3 BHK,Semi Furnished,Double Sharing,30000,No,Yes,DN Nagar Metro
+Bengaluru,Panduranga Nagar,18000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,JP Nagar Metro
+Noida,Sector 128,21000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Noida Sector 137 Metro
+Hyderabad,Ameerpet,7000,4 BHK,Semi Furnished,Double Sharing,7000,No,No,Ameerpet Metro
+Pune,Nanded,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Swargate Metro
+Bengaluru,BTM 1st Stage,12000,2 BHK,Semi Furnished,Single Room,24000,No,No,RV Road Metro
+Mumbai,Naigaon East,15000,3 BHK,Semi Furnished,Single Room,30000,No,No,Naigaon Station
+Chennai,Guindy,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Guindy Metro
+Bengaluru,Koramangala,20000,2 BHK,Semi Furnished,Single Room,85000,Yes,Yes,Trinity Metro
+Bengaluru,Whitefield,11000,3 BHK,Semi Furnished,Double Sharing,30000,No,Yes,Whitefield Metro
+Chennai,Thiruvanmiyur,12000,3 BHK,Semi Furnished,Single Room,24000,No,No,Taramani Metro
+Pune,Shivane,4000,4 BHK,Semi Furnished,Double Sharing,4000,No,No,Vanaz Metro
+Noida,Amrapali,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Noida Sector 52 Metro
+Mumbai,Kalina,22000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Santacruz Metro
+Mumbai,Andheri West,30000,2 BHK,Furnished,Single Room,75000,Yes,Yes,Versova Metro
+Chennai,Guindy,12000,4 BHK,Semi Furnished,Single Room,12000,No,No,Little Mount Metro
+Hyderabad,Hitech City,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,HITEC City Metro
+Delhi,Sector 43,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Sector 42-43 Metro
+Delhi,Sector 41,12000,3 BHK,Semi Furnished,Double Sharing,24000,No,No,HUDA City Centre Metro
+Chennai,Pallavaram,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Pallavaram Metro
+Chennai,Taramani,12000,2 BHK,Semi Furnished,Single Room,24000,No,No,Taramani Metro
+Mumbai,Andheri East,16500,3 BHK,Furnished,Single Room,32500,No,No,Chakala Metro
+Noida,Sector 77,13000,4 BHK,Semi Furnished,Single Room,26000,Yes,Yes,Noida Sector 76 Metro
+Pune,Baner,8000,4 BHK,Semi Furnished,Double Sharing,8000,No,No,Balewadi Metro
+Ghaziabad,Siddharth Vihar,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Shaheed Sthal Metro
+Bengaluru,Whitefield,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Whitefield Metro
+Hyderabad,Banjara Hills,8000,2 BHK,Semi Furnished,Single Room,16000,No,No,Panjagutta Metro
+Mumbai,Worli,11000,4 BHK,Semi Furnished,Double Sharing,22000,No,No,Lower Parel Station
+Mumbai,Airoli,8000,4 BHK,Semi Furnished,Single Room,16000,No,No,Airoli Station
+Noida,Pari Chowk,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Pari Chowk Metro
+Mumbai,Chembur West,15000,2 BHK,Semi Furnished,Single Room,33000,No,No,Chembur Metro
+Mumbai,Powai,17500,3 BHK,Furnished,Single Room,50000,Yes,Yes,Saki Naka Metro
+Bengaluru,Bellandur,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Bellandur Metro
+Hyderabad,Madhapur,15000,2 BHK,Semi Furnished,Single Room,30000,No,No,Raidurg Metro
+Mumbai,Worli,22000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Worli Metro
+Hyderabad,Manikonda,12000,2 BHK,Semi Furnished,Single Room,24000,No,Yes,Raidurg Metro
+Delhi,Sector 127,12000,3 BHK,Furnished,Single Room,24000,Yes,Yes,Mohali Metro
+Noida,Sector 62,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Noida Electronic City Metro
+Hyderabad,Kondapur,16000,2 BHK,Semi Furnished,Single Room,32000,Yes,Yes,Raidurg Metro
+Chennai,Anna Nagar,10000,4 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Anna Nagar Metro
+Chennai,Guindy,10000,4 BHK,Semi Furnished,Double Sharing,10000,No,No,Little Mount Metro
+Mumbai,Andheri East,25000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Chakala Metro
+Mumbai,Lower Parel,30000,2 BHK,Semi Furnished,Single Room,60000,Yes,Yes,Lower Parel Station
+Chennai,Saidapet,12000,3 BHK,Semi Furnished,Single Room,24000,No,No,Saidapet Metro
+Delhi,Sector 48,23000,2 BHK,Semi Furnished,Single Room,46000,Yes,Yes,Subhash Chowk Metro
+Pune,Shivajinagar,15000,4 BHK,Semi Furnished,Double Sharing,30000,No,No,Shivajinagar Metro
+Noida,Sector 168,17000,2 BHK,Furnished,Single Room,34000,Yes,Yes,Sector 142 Metro
+Mumbai,Dadar West,15000,3 BHK,Semi Furnished,Single Room,30000,No,No,Dadar Station
+Chennai,Manapakkam,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Ekkattuthangal Metro
+Pune,Balewadi,12000,4 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Balewadi Metro
+Noida,Sector 100,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 101 Metro
+Delhi,Sector 84,12100,3 BHK,Furnished,Single Room,36600,Yes,Yes,Dwarka Expressway Metro
+Chennai,Perungalathur,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Perungalathur
+Mumbai,Ghatkopar West,18000,2 BHK,Furnished,Single Room,50000,No,Yes,Ghatkopar
+Bengaluru,Bellandur,25000,3 BHK,Furnished,Single Room,108000,Yes,Yes,Bellandur
+Delhi,Sector 46,11000,2 BHK,Semi Furnished,Single Room,22000,Yes,Yes,HUDA City Centre
+Hyderabad,Gachibowli,22000,3 BHK,Furnished,Single Room,60000,Yes,Yes,Raidurg
+Bengaluru,Jayanagar,15000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Jayanagar
+Mumbai,Mahim West,22000,2 BHK,Furnished,Single Room,60000,No,Yes,Mahim
+Mumbai,BKC,25000,2 BHK,Furnished,Single Room,75000,Yes,Yes,Bandra
+Bengaluru,Whitefield,13000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,ITPL
+Bengaluru,SG Palya,10000,2 BHK,Semi Furnished,Single Room,25000,No,No,Rashtreeya Vidyalaya Road
+Noida,Noida Extension,14000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 52
+Chennai,OMR,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Sholinganallur
+Mumbai,BKC,25000,4 BHK,Furnished,Single Room,50000,No,Yes,Bandra
+Hyderabad,Telecom Nagar,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Hitech City
+Pune,Aundh,10000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Shivaji Nagar
+Mumbai,Andheri West,22000,2 BHK,Furnished,Single Room,60000,No,Yes,DN Nagar
+Bengaluru,Akshayanagar,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,JP Nagar
+Hyderabad,Kokapet,20000,3 BHK,Furnished,Single Room,40000,Yes,Yes,Raidurg
+Bengaluru,Banashankari,12000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Banashankari
+Bengaluru,JP Nagar,12000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,JP Nagar
+Bengaluru,Koramangala,18000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Trinity
+Mumbai,Santacruz East,8500,3 BHK,Furnished,Double Sharing,20000,No,Yes,Santacruz
+Bengaluru,Indiranagar,11000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Indiranagar
+Mumbai,Airoli,12000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Airoli
+Mumbai,Dadar,15000,2 BHK,Furnished,Double Sharing,40000,No,Yes,Dadar
+Mumbai,Dharampeth,8000,2 BHK,Semi Furnished,Single Room,15000,Yes,No,Airport South
+Noida,Gaur City 2,12000,2 BHK,Furnished,Single Room,25000,Yes,Yes,Noida Sector 52
+Bengaluru,Electronic City,15000,3 BHK,Furnished,Single Room,40000,Yes,Yes,Electronic City
+Noida,Sector 137,11000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Sector 137
+Bengaluru,HSR Layout,15000,3 BHK,Semi Furnished,Single Room,35000,Yes,Yes,HSR Layout
+Chennai,Santhosapuram,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,Medavakkam
+Kochi,Infopark,7500,2 BHK,Semi Furnished,Double Sharing,15000,Yes,Yes,Kakkanad
+Chennai,Mylapore,13000,2 BHK,Semi Furnished,Single Room,30000,Yes,No,Thirumayilai
+Delhi,Okhla Phase 3,20000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Okhla NSIC
+Bengaluru,Sarjapur Road,22000,3 BHK,Furnished,Single Room,60000,Yes,Yes,Bellandur
+Hyderabad,Hitech City,9000,2 BHK,Semi Furnished,Single Room,8000,Yes,Yes,Hitech City
+Bengaluru,Indiranagar,20000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Indiranagar
+Delhi,South Delhi,17000,2 BHK,Furnished,Single Room,35000,Yes,Yes,INA
+Pune,Baner,14000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Balewadi
+Mumbai,Lower Parel,30000,2 BHK,Furnished,Single Room,80000,No,Yes,Lower Parel
+Pune,Kothrud,10000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Vanaz
+Delhi,Rajendra Nagar,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,No,Karol Bagh
+Hyderabad,Kondapur,18000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Kondapur
+Bengaluru,Richmond Circle,25000,2 BHK,Furnished,Single Room,60000,Yes,Yes,Cubbon Park
+Pune,Ravet,9000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Akurdi
+Mumbai,Bandra West,50000,2 BHK,Furnished,Single Room,150000,Yes,Yes,Bandra
+Mumbai,Chembur,20000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Chembur
+Delhi,Sector 14,12000,4 BHK,Furnished,Single Room,24000,Yes,Yes,Neelam Chowk Ajronda
+Mumbai,Vile Parle East,18000,4 BHK,Furnished,Double Sharing,40000,No,Yes,Vile Parle
+Mumbai,Kharghar,12000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Kharghar
+Noida,Sector 19,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 18
+Noida,Greater Noida West,14000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 52
+Mumbai,Kanjurmarg East,18000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Kanjurmarg
+Noida,Sector 78,13000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Sector 101
+Mumbai,Powai,22000,2 BHK,Furnished,Single Room,60000,Yes,Yes,Saki Naka
+Delhi,Laxmi Nagar,10000,2 BHK,Semi Furnished,Single Room,20000,No,No,Laxmi Nagar
+Chennai,Perungudi,12000,2 BHK,Semi Furnished,Double Sharing,25000,Yes,Yes,Perungudi
+Mumbai,Charni Road,12000,2 BHK,Semi Furnished,Double Sharing,25000,No,No,Charni Road
+Chennai,Thoraipakkam,7000,2 BHK,Semi Furnished,Single Room,15000,Yes,Yes,Thoraipakkam
+Mumbai,Prabhadevi,25000,2 BHK,Furnished,Single Room,60000,No,Yes,Prabhadevi
+Chennai,Guindy,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Guindy
+Delhi,Kalkaji,15000,2 BHK,Semi Furnished,Single Room,30000,No,No,Kalkaji Mandir
+Mumbai,Kalina,13250,2 BHK,Furnished,Double Sharing,25000,Yes,Yes,Kalina
+Kochi,Thrippunithura,10000,3 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Thrippunithura
+Delhi,Sector 57,20000,3 BHK,Furnished,Single Room,40000,Yes,Yes,Rapid Metro Sector 55-56
+Noida,Sector 125,12000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Botanical Garden
+Bengaluru,RT Nagar,12000,2 BHK,Semi Furnished,Single Room,25000,Yes,No,Hebbal
+Bengaluru,Kengeri,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Kengeri
+Pune,Tathawade,12000,2 BHK,Furnished,Single Room,25000,Yes,Yes,Wakad
+Bengaluru,JP Nagar 7th Phase,25000,2 BHK,Furnished,Single Room,60000,Yes,Yes,JP Nagar
+Bengaluru,Indiranagar,23500,2 BHK,Furnished,Single Room,150000,Yes,Yes,Indiranagar
+Noida,Sector 77,13000,2 BHK,Furnished,Single Room,10000,Yes,Yes,Sector 101
+Mumbai,Chembur,18000,2 BHK,Semi Furnished,Single Room,45000,Yes,Yes,Chembur
+Bengaluru,Sarjapur Road,17500,3 BHK,Semi Furnished,Single Room,66000,Yes,Yes,Karmelaram
+Pune,Hinjewadi,10000,2 BHK,Semi Furnished,Double Sharing,20000,Yes,Yes,Hinjewadi
+Bengaluru,Mahadevapura,20000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Benniganahalli
+Bengaluru,BTM 1st Stage,12000,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,BTM Layout
+Hyderabad,Hitech City,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Hitech City
+Noida,Sector 76,15000,3 BHK,Semi Furnished,Single Room,15000,Yes,Yes,Sector 76 Metro
+Mumbai,Malad West,11000,2 BHK,Furnished,Double Sharing,22000,No,No,Malad West Metro
+Noida,Gaur City 1,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Noida Sector 52 Metro
+Hyderabad,Kokapet,12000,3 BHK,Furnished,Single Room,24000,Yes,Yes,Raidurg Metro
+Hyderabad,Kokapet,21000,3 BHK,Furnished,Single Room,42000,Yes,Yes,Raidurg Metro
+Bengaluru,Yelahanka,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Yelahanka Metro
+Chennai,Thoraipakkam,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Thoraipakkam Metro
+Mumbai,Malad East,35000,2 BHK,Semi Furnished,Single Room,70000,Yes,Yes,Kurla Metro
+Noida,Sector 62,15000,2 BHK,Furnished,Single Room,15000,Yes,Yes,Noida Electronic City Metro
+Delhi,Lajpat Nagar,14000,2 BHK,Furnished,Single Room,28000,No,No,Lajpat Nagar Metro
+Chennai,Velachery,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Velachery MRTS
+Noida,Sector 15,13000,2 BHK,Furnished,Single Room,26000,Yes,Yes,Sector 15 Metro
+Bengaluru,HSR Layout,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,HSR Layout Metro
+Noida,Sector 144,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Sector 144 Metro
+Mumbai,Kurla West,42000,2 BHK,Semi Furnished,Double Sharing,120000,Yes,Yes,Kurla Metro
+Mumbai,Andheri West,15000,2 BHK,Furnished,Double Sharing,30000,No,No,Andheri Metro
+Chennai,T Nagar,8000,3 BHK,Furnished,Double Sharing,16000,No,No,T Nagar Metro
+Mumbai,Powai,45000,3 BHK,Furnished,Single Room,90000,Yes,Yes,Powai Metro
+Bengaluru,Electronic City,16000,3 BHK,Furnished,Single Room,35000,Yes,Yes,Electronic City Metro
+Noida,Sector 137,14000,2 BHK,Furnished,Single Room,14000,Yes,Yes,Sector 137 Metro
+Bengaluru,Whitefield,20500,2 BHK,Furnished,Single Room,123000,Yes,Yes,Whitefield Metro
+Bengaluru,Cooke Town,13500,3 BHK,Furnished,Single Room,45000,Yes,Yes,Cubbon Park Metro
+Ahmedabad,Bopal,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Thaltej Metro
+Noida,Greater Noida West,12000,3 BHK,Furnished,Single Room,24000,Yes,Yes,Noida Sector 52 Metro
+Delhi,Ashram,13000,2 BHK,Furnished,Single Room,26000,No,No,Ashram Metro
+Pune,Baner,8000,2 BHK,Furnished,Double Sharing,16000,Yes,Yes,Baner Metro
+Bengaluru,Kodathi,9000,3 BHK,Furnished,Double Sharing,20000,No,No,Kadubeesanahalli Metro
+Bengaluru,Bellandur,9000,2 BHK,Furnished,Single Room,18000,No,Yes,Bellandur Metro
+Bengaluru,Electronic City,15000,2 BHK,Semi Furnished,Single Room,25000,Yes,No,Electronic City Metro
+Mumbai,Parel,25000,2 BHK,Furnished,Double Sharing,50000,Yes,Yes,Parel Metro
+Bengaluru,Ramamurthy Nagar,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Baiyappanahalli Metro
+Chennai,Padur,15000,2 BHK,Furnished,Single Room,20000,Yes,Yes,SIPCOT Metro
+Pune,Baner,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Baner Metro
+Delhi,Dwarka Sector 19,19000,3 BHK,Furnished,Single Room,19000,Yes,Yes,Dwarka Sector 10 Metro
+Bengaluru,Koramangala,19000,2 BHK,Furnished,Single Room,38000,Yes,Yes,Koramangala Metro
+Kolkata,New Town,9000,2 BHK,Furnished,Single Room,18000,Yes,Yes,Sector V Metro
+Noida,Sector 78,12500,2 BHK,Semi Furnished,Single Room,12500,Yes,Yes,Sector 101 Metro
+Noida,Sector 62,8000,2 BHK,Furnished,Single Room,16000,No,No,Noida Electronic City Metro
+Hyderabad,Tellapur,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Lingampally Metro
+Hyderabad,Shaikpet,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Chennai,Velachery,8000,2 BHK,Furnished,Single Room,16000,No,No,Velachery MRTS
+Delhi,Sector 45,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Huda City Centre Metro
+Mumbai,Malad West,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Malad West Metro
+Noida,Greater Noida West,9000,3 BHK,Semi Furnished,Single Room,9000,Yes,Yes,Noida Sector 52 Metro
+Bengaluru,Kadubeesanahalli,16000,2 BHK,Furnished,Single Room,32000,Yes,Yes,Kadubeesanahalli Metro
+Bengaluru,Kundalahalli,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Kundalahalli Metro
+Mumbai,Parel,10000,2 BHK,Furnished,Double Sharing,20000,No,No,Parel Metro
+Delhi,Mahipalpur,13000,2 BHK,Furnished,Single Room,26000,No,No,Aerocity Metro
+Bengaluru,MG Road,12000,2 BHK,Furnished,Single Room,24000,Yes,No,MG Road Metro
+Pune,Nigdi,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Sant Tukaram Nagar Metro
+Ahmedabad,Ellisbridge,15000,2 BHK,Furnished,Double Sharing,30000,Yes,No,Old High Court Metro
+Bengaluru,Rajajinagar,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Rajajinagar Metro
+Kochi,Kakkanad,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Kakkanad Metro
+Bengaluru,Yelahanka,7000,3 BHK,Semi Furnished,Double Sharing,7000,Yes,No,Yelahanka Metro
+Ahmedabad,Ramdev Nagar,10000,2 BHK,Furnished,Double Sharing,20000,Yes,Yes,Thaltej Metro
+Noida,Sector 135,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Sector 137 Metro
+Delhi,Malviya Nagar,15000,3 BHK,Furnished,Single Room,30000,Yes,Yes,Malviya Nagar Metro
+Chennai,Thiruvanmiyur,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Thiruvanmiyur MRTS
+Noida,Sector 50,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Sector 50 Metro
+Noida,Sector 137,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Sector 137 Metro
+Delhi,Sector 38,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Huda City Centre Metro
+Pune,Baner,8000,2 BHK,Furnished,Double Sharing,16000,Yes,Yes,Baner Metro
+Kolkata,Ballygunge,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Rabindra Sadan Metro
+Delhi,Manesar,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Millennium City Metro
+Bengaluru,HSR Layout,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,HSR Layout Metro
+Bengaluru,Akshayanagar,12000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,JP Nagar Metro
+Noida,Sector 44,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Botanical Garden Metro
+Mumbai,Malad West,27000,2 BHK,Furnished,Single Room,54000,Yes,Yes,Malad West Metro
+Hyderabad,Kondapur,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Kondapur Metro
+Delhi,Ranjeet Nagar,16000,3 BHK,Furnished,Single Room,32000,Yes,No,Rajendra Place Metro
+Hyderabad,Miyapur,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Miyapur Metro
+Bengaluru,Brookefield,11000,2 BHK,Furnished,Single Room,22000,Yes,Yes,Brookefield Metro
+Pune,Karve Nagar,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Vanaz Metro
+Bengaluru,Whitefield,8000,2 BHK,Furnished,Double Sharing,16000,No,No,Whitefield Metro
+Delhi,Sector 38,18000,3 BHK,Furnished,Single Room,26000,Yes,Yes,Huda City Centre Metro
+Chennai,Ambattur,13000,2 BHK,Furnished,Single Room,26000,Yes,Yes,Ambattur Metro
+Bengaluru,Munnekollal,15000,2 BHK,Furnished,Single Room,15000,Yes,Yes,Kundalahalli Metro
+Mumbai,Dighe,12000,2 BHK,Furnished,Double Sharing,24000,No,No,Airoli Metro
+Chennai,Taramani,10000,2 BHK,Furnished,Single Room,20000,No,No,Taramani MRTS
+Chennai,Thoraipakkam,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Thoraipakkam Metro
+Bengaluru,Bellandur,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Bellandur Metro
+Mumbai,Kalyan,10000,2 BHK,Furnished,Single Room,20000,No,No,Kalyan Metro
+Hyderabad,Gachibowli,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Raidurg Metro
+Bengaluru,Kodathi,18000,3 BHK,Furnished,Single Room,36000,Yes,Yes,Kadubeesanahalli Metro
+Chennai,Navalur,16000,2 BHK,Furnished,Single Room,32000,Yes,Yes,SIPCOT Metro
+Chennai,Perungudi,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Perungudi MRTS
+Mumbai,Goregaon East,20000,2 BHK,Furnished,Double Sharing,40000,Yes,Yes,Goregaon Metro
+Bengaluru,Marathahalli,7000,2 BHK,Furnished,Double Sharing,14000,No,No,Marathahalli Metro
+Mumbai,Goregaon East,10000,2 BHK,Furnished,Double Sharing,20000,No,No,Goregaon Metro
+Bengaluru,HSR Layout,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,HSR Layout Metro
+Gurugram,Sector 28,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,MG Road Metro
+Mumbai,Ghatkopar East,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Ghatkopar Metro
+Chennai,Thoraipakkam,7000,2 BHK,Furnished,Single Room,14000,No,No,Thoraipakkam Metro
+Bengaluru,Baiyappanahalli,7000,2 BHK,Furnished,Double Sharing,14000,No,No,Baiyappanahalli Metro
+Bengaluru,Harlur,11500,2 BHK,Furnished,Single Room,25000,Yes,Yes,HSR Layout Metro
+Mumbai,Louis Wadi,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Thane Metro
+Ahmedabad,Bopal,10000,2 BHK,Furnished,Double Sharing,20000,Yes,Yes,Thaltej Metro
+Mumbai,Kanjurmarg West,35000,2 BHK,Furnished,Single Room,70000,Yes,Yes,Kanjurmarg Metro
+Mumbai,Vashi,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Vashi Metro
+Hyderabad,Madhapur,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Raidurg Metro
+Mumbai,Kandivali West,10000,3 BHK,Furnished,Double Sharing,31000,Yes,Yes,Kandivali Metro
+Hyderabad,Kompally,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,JBS Parade Ground Metro
+Pune,Tathawade,8000,3 BHK,Semi Furnished,Single Room,15000,Yes,Yes,Wakad Metro
+Hyderabad,Hitech City,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Hitech City Metro
+Noida,Sector 104,8000,2 BHK,Furnished,Single Room,16000,No,No,Noida Sector 101 Metro
+Bengaluru,CV Raman Nagar,16000,2 BHK,Furnished,Single Room,32000,Yes,Yes,Benniganahalli Metro
+Delhi,Vaishali Nagar,10000,3 BHK,Furnished,Single Room,20000,No,No,Ajmer Junction
+Hyderabad,Chikkadpally,20000,2 BHK,Furnished,Double Sharing,40000,Yes,Yes,Narayanguda Metro
+Chennai,Velachery,8000,2 BHK,Furnished,Double Sharing,16000,No,No,Velachery MRTS
+Delhi,Jamia Nagar,8000,2 BHK,Semi Furnished,Single Room,16000,No,No,Jasola Metro
+Chennai,Velachery,5000,3 BHK,Semi Furnished,Double Sharing,10000,No,No,Velachery MRTS
+Pune,Tathawade,12000,2 BHK,Semi Furnished,Double Sharing,12500,Yes,Yes,Akurdi Metro
+Bengaluru,C V Raman Nagar,14000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Benniganahalli Metro
+Chennai,Chennai Central,10000,3 BHK,Semi Furnished,Double Sharing,20000,No,No,Central Metro
+Mumbai,Karanjade,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Panvel Metro
+Noida,Noida Extension,15000,2 BHK,Furnished,Single Room,15000,Yes,Yes,Sector 52 Metro
+Mumbai,Goregaon East,28000,3 BHK,Furnished,Single Room,60000,Yes,Yes,Goregaon Metro
+Chennai,Padur,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Sipcot Metro
+Delhi,Taj Nagri Phase 2,12000,2 BHK,Semi Furnished,Double Sharing,24000,Yes,Yes,Taj East Gate Metro
+Bengaluru,Koramangala,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Trinity Metro
+Bengaluru,Kasavanahalli,12000,2 BHK,Furnished,Single Room,35000,Yes,Yes,Bellandur Metro
+Gurugram,Sector 66,30000,4 BHK,Semi Furnished,Single Room,60000,Yes,Yes,Sector 55-56 Metro
+Hyderabad,Manikonda,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Raidurg Metro
+Mumbai,Andheri East,22000,3 BHK,Furnished,Single Room,44000,Yes,Yes,Andheri Metro
+Bengaluru,Koramangala,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Koramangala Metro
+Bengaluru,HSR Layout,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,HSR Layout Metro
+Ahmedabad,Ahmedabad West,10000,3 BHK,Semi Furnished,Double Sharing,20000,Yes,No,Thaltej Metro
+Bengaluru,Domlur,26000,3 BHK,Furnished,Single Room,50000,Yes,Yes,Indiranagar Metro
+Hyderabad,Gachibowli,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Mumbai,Chembur,30000,2 BHK,Furnished,Single Room,60000,Yes,Yes,Chembur Metro
+Mumbai,Goregaon East,25000,3 BHK,Furnished,Single Room,50000,Yes,Yes,Goregaon Metro
+Bengaluru,HSR Layout,10000,3 BHK,Semi Furnished,Double Sharing,20000,No,No,HSR Layout Metro
+Hyderabad,Gachibowli,13000,3 BHK,Semi Furnished,Double Sharing,26000,Yes,Yes,Raidurg Metro
+Mumbai,Thane West,22000,2 BHK,Unfurnished,Single Room,44000,Yes,Yes,Thane Metro
+Mumbai,BKC,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,BKC Metro
+Bengaluru,HSR Layout,26000,3 BHK,Furnished,Single Room,52000,Yes,Yes,HSR Layout Metro
+Bengaluru,C V Raman Nagar,23500,3 BHK,Semi Furnished,Single Room,100000,Yes,Yes,Benniganahalli Metro
+Ahmedabad,Sarkhej,10000,3 BHK,Semi Furnished,Single Room,20000,No,No,Thaltej Metro
+Mumbai,Andheri East,18000,3 BHK,Semi Furnished,Double Sharing,36000,Yes,Yes,WEH Metro
+Chennai,Siruseri,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Sipcot Metro
+Chennai,Gandhipuram,7000,3 BHK,Semi Furnished,Double Sharing,14000,No,No,Gandhipuram Bus Stand
+Bengaluru,Hebbal,10000,3 BHK,Semi Furnished,Single Room,20000,Yes,No,Hebbal Metro
+Bengaluru,Thanisandra,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Nagavara Metro
+Mumbai,Marol,25000,3 BHK,Furnished,Single Room,50000,Yes,Yes,Marol Naka Metro
+Bengaluru,Electronic City,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Electronic City Metro
+Pune,Pune City,12000,3 BHK,Semi Furnished,Single Room,24000,No,No,Civil Court Metro
+Hyderabad,Hitech City,12000,3 BHK,Furnished,Single Room,24000,Yes,Yes,Hitech City Metro
+Gurugram,Sector 53,28000,3 BHK,Furnished,Single Room,56000,Yes,Yes,Sector 54 Chowk Metro
+Bengaluru,Horamavu,9000,2 BHK,Furnished,Single Room,18000,Yes,No,Baiyappanahalli Metro
+Hyderabad,Somajiguda,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Panjagutta Metro
+Delhi,Kashmere Gate,8000,4 BHK,Furnished,Single Room,16000,No,No,Kashmere Gate Metro
+Bengaluru,Marathahalli,15500,2 BHK,Semi Furnished,Single Room,55000,Yes,Yes,Kundalahalli Metro
+Gurugram,Sector 83,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Dwarka Expressway Metro
+Hyderabad,Banjara Hills,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Irrum Manzil Metro
+Bengaluru,Nagavara,6000,3 BHK,Semi Furnished,Double Sharing,12000,No,No,Nagavara Metro
+Chennai,Chennai Central,10000,3 BHK,Semi Furnished,Single Room,20000,No,No,Central Metro
+Bengaluru,Nagavara,22000,3 BHK,Semi Furnished,Single Room,44000,Yes,Yes,Nagavara Metro
+Bengaluru,Harlur,16000,4 BHK,Furnished,Single Room,50000,Yes,Yes,HSR Layout Metro
+Bengaluru,Mahadevapura,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Garudacharapalya Metro
+Bengaluru,Kasavanahalli,12500,2 BHK,Furnished,Single Room,35000,Yes,Yes,Bellandur Metro
+Bengaluru,HSR Layout,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,HSR Layout Metro
+Bengaluru,Cambridge Layout,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Halasuru Metro
+Bengaluru,Yelahanka,10000,3 BHK,Semi Furnished,Double Sharing,20000,No,No,Yelahanka Metro
+Bengaluru,Rajajinagar,10000,3 BHK,Semi Furnished,Single Room,20000,No,No,Rajajinagar Metro
+Mumbai,Powai,18000,4 BHK,Furnished,Single Room,40000,Yes,Yes,Saki Naka Metro
+Mumbai,Goregaon East,6000,1 RK,Semi Furnished,Double Sharing,12000,No,No,Goregaon Metro
+Hyderabad,Kukatpally,12000,3 BHK,Semi Furnished,Single Room,24000,No,No,KPHB Colony Metro
+Mumbai,Andheri East,40000,3 BHK,Furnished,Single Room,80000,Yes,Yes,Andheri Metro
+Hyderabad,Moosapet,7000,3 BHK,Semi Furnished,Double Sharing,14000,No,No,Moosapet Metro
+Mumbai,Kalina,22000,3 BHK,Furnished,Single Room,44000,Yes,Yes,Kalina Metro
+Gurugram,Sector 95,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Dwarka Expressway Metro
+Hyderabad,Kothaguda,20000,3 BHK,Furnished,Single Room,10000,Yes,Yes,Hitech City Metro
+Gurugram,Gurgaon Central,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Huda City Centre Metro
+Chennai,Chennai Central,20000,3 BHK,Furnished,Double Sharing,40000,Yes,No,Central Metro
+Bengaluru,Mahadevapura,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Garudacharapalya Metro
+Mumbai,Malad West,35000,2 BHK,Furnished,Single Room,70000,Yes,Yes,Malad West Metro
+Mumbai,Nerul,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Nerul Metro
+Mumbai,Chembur,22000,3 BHK,Semi Furnished,Single Room,44000,Yes,Yes,Chembur Metro
+Noida,Tech Zone 4,15000,4 BHK,Furnished,Single Room,8000,Yes,Yes,Noida Sector 51 Metro
+Mumbai,Kandivali West,12000,1 RK,Furnished,Double Sharing,12000,No,Yes,Kandivali Metro
+Mumbai,Matunga East,30000,3 BHK,Furnished,Single Room,60000,Yes,Yes,Matunga Metro
+Hyderabad,Adibatla,7500,2 BHK,Unfurnished,Single Room,15000,Yes,Yes,Raidurg Metro
+Bengaluru,Maruthi Sevanagar,14000,2 BHK,Furnished,Single Room,28000,Yes,Yes,Baiyappanahalli Metro
+Ghaziabad,Crossings Republik,11000,2 BHK,Furnished,Single Room,13000,Yes,Yes,Noida Electronic City Metro
+Noida,Gaur City 2,15000,2 BHK,Furnished,Single Room,0,Yes,Yes,Noida Sector 52 Metro
+Hyderabad,Hitech City,18000,3 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Raidurg Metro
+Gurugram,Sector 43,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Huda City Centre Metro
+Bengaluru,Bannerghatta Road,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Jayadeva Metro
+Noida,Noida West,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Sector 52 Metro
+Delhi,Malviya Nagar,12000,3 BHK,Semi Furnished,Single Room,24000,No,No,Malviya Nagar Metro
+Mumbai,Kalyan West,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Kalyan Metro
+Noida,Sector 168,26000,2 BHK,Semi Furnished,Single Room,26000,Yes,Yes,Noida Sector 142 Metro
+Noida,Sector 150,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Sector 148 Metro
+Delhi,Vasant Kunj,10000,3 BHK,Semi Furnished,Single Room,20000,No,No,Chhatarpur Metro
+Bengaluru,Koramangala,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Koramangala Metro
+Bengaluru,Koramangala,30000,3 BHK,Semi Furnished,Single Room,60000,Yes,Yes,Koramangala Metro
+Noida,Sector 93A,20000,3 BHK,Furnished,Single Room,10000,Yes,Yes,Noida Sector 83 Metro
+Chennai,Ashok Nagar,7000,3 BHK,Semi Furnished,Single Room,14000,No,No,Ashok Nagar Metro
+Bengaluru,Koramangala,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Koramangala Metro
+Bengaluru,Varthur,35000,3 BHK,Semi Furnished,Single Room,70000,Yes,Yes,Whitefield Metro
+Bengaluru,Marathahalli,10000,3 BHK,Semi Furnished,Double Sharing,20000,No,No,Marathahalli Metro
+Noida,Sector 137,16000,2 BHK,Semi Furnished,Single Room,32000,Yes,Yes,Noida Sector 137 Metro
+Mumbai,Navi Mumbai Central,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Belapur Metro
+Indore,Vijay Nagar,5500,1 RK,Furnished,Double Sharing,5500,No,No,Vijay Nagar Metro
+Chennai,Ramapuram,15000,3 BHK,Semi Furnished,Double Sharing,30000,Yes,No,Ramapuram Metro
+Mumbai,Bandra West,35000,3 BHK,Furnished,Single Room,70000,Yes,Yes,Bandra Metro
+Hyderabad,Hyderabad West,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Bengaluru,Sarjapur Road,32000,4 BHK,Furnished,Single Room,50000,Yes,Yes,Karmelaram Metro
+Bengaluru,Mathikere,10000,2 BHK,Furnished,Double Sharing,20000,Yes,No,Yeshwanthpur Metro
+Bengaluru,Bellandur,23000,3 BHK,Furnished,Single Room,69000,Yes,Yes,Bellandur Metro
+Chennai,Ramapuram,10000,3 BHK,Semi Furnished,Single Room,20000,No,No,DLF IT Park Metro
+Chennai,Airport Area,15000,4 BHK,Furnished,Single Room,30000,Yes,Yes,Airport Metro
+Pune,Baner,25000,3 BHK,Furnished,Double Sharing,50000,Yes,Yes,Baner Metro
+Bengaluru,Halasuru,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Halasuru Metro
+Mumbai,Kalina,40000,3 BHK,Furnished,Single Room,80000,Yes,Yes,Kalina Metro
+Mumbai,Nerul,7000,3 BHK,Semi Furnished,Single Room,14000,No,No,Nerul Metro
+Mumbai,Sion,15000,3 BHK,Semi Furnished,Single Room,30000,No,No,Sion Metro
+Mumbai,Powai,20000,3 BHK,Semi Furnished,Double Sharing,40000,Yes,Yes,Saki Naka Metro
+Pune,Keshav Nagar,16000,2 BHK,Furnished,Single Room,26000,Yes,Yes,Ramwadi Metro
+Hyderabad,Nanakramguda,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Raidurg Metro
+Delhi,Okhla Phase 1,12000,3 BHK,Semi Furnished,Double Sharing,24000,No,No,Okhla NSIC Metro
+Bengaluru,Kalyan Nagar,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,HRBR Layout Metro
+Bengaluru,Indiranagar,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Indiranagar Metro
+Gurugram,Gurgaon Central,15000,3 BHK,Semi Furnished,Single Room,30000,No,No,Huda City Centre Metro
+Ahmedabad,Satellite,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Satellite Metro
+Bengaluru,HSR Layout Sector 5,18000,3 BHK,Furnished,Single Room,36000,Yes,Yes,HSR Layout Metro
+Chennai,K K Nagar,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,No,Ashok Nagar Metro
+Ahmedabad,Vastrapur,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Vastrapur Metro
+Chennai,Nungambakkam,10000,3 BHK,Semi Furnished,Single Room,20000,No,No,Nungambakkam Metro
+Pune,Kothrud,13000,3 BHK,Semi Furnished,Single Room,13000,Yes,Yes,Vanaz Metro
+Noida,Sector 135,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Noida Sector 137 Metro
+Noida,Noida West,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Sector 52 Metro
+Hyderabad,Kukatpally,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,KPHB Colony Metro
+Mumbai,Goregaon,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Goregaon Metro
+Mumbai,Chunabhatti,18000,3 BHK,Semi Furnished,Single Room,36000,No,No,Chunabhatti Metro
+Bengaluru,HSR Layout,25000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,HSR Layout Metro
+Hyderabad,HITEC City,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,HITEC City Metro
+Mumbai,BKC G Block,30000,2 BHK,Furnished,Single Room,60000,No,Yes,BKC Metro
+Chennai,Ambattur,8500,2 BHK,Semi Furnished,Double Sharing,17000,Yes,No,Ambattur Metro
+Bengaluru,Whitefield,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Kadugodi Metro
+Mumbai,Nariman Point,20000,2 BHK,Furnished,Single Room,40000,No,Yes,Churchgate Metro
+Bengaluru,HBR Layout,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Baiyappanahalli Metro
+Bengaluru,ITI Layout Adugodi,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Trinity Metro
+Mumbai,BKC,25000,3 BHK,Semi Furnished,Single Room,50000,Yes,Yes,BKC Metro
+Bengaluru,Hennur,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Nagawara Metro
+Gurugram,Sector 57,16000,2 BHK,Semi Furnished,Single Room,32000,Yes,Yes,Sector 55-56 Metro
+Chennai,Thoraipakkam,7500,2 BHK,Semi Furnished,Single Room,15000,Yes,No,Thoraipakkam Metro
+Hyderabad,Kondapur,17000,2 BHK,Semi Furnished,Single Room,34000,Yes,Yes,Raidurg Metro
+Bengaluru,Ulsoor,10000,4 BHK,Furnished,Single Room,20000,No,No,Halasuru Metro
+Chennai,Anna Nagar,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Anna Nagar Tower Metro
+Noida,Noida Sector 62,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Noida Sector 62 Metro
+Hyderabad,HITEC City,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,HITEC City Metro
+Chennai,Medavakkam,10000,3 BHK,Furnished,Double Sharing,20000,Yes,No,Velachery Metro
+Pune,Camp,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Pune Station Metro
+Ghaziabad,Siddharth Vihar,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Noida Electronic City Metro
+Noida,Sector 62,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Noida Sector 62 Metro
+Chennai,Siruseri,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,Yes,Siruseri Metro
+Bengaluru,Whitefield,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Whitefield Metro
+Hyderabad,Gachibowli,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Bengaluru,Koramangala,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Trinity Metro
+Pune,Wakad,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,PCMC Metro
+Chennai,Padur,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Siruseri Metro
+Hyderabad,Ameerpet,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Ameerpet Metro
+Chennai,OMR,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Sholinganallur Metro
+Bengaluru,MG Road,18000,2 BHK,Furnished,Double Sharing,36000,Yes,Yes,Indiranagar Metro
+Delhi,Vikaspuri,11000,2 BHK,Semi Furnished,Double Sharing,22000,Yes,No,Uttam Nagar West Metro
+Jaipur,Mansarovar,5500,2 BHK,Semi Furnished,Single Room,11000,Yes,No,Mansarovar Metro
+Pune,Kondhwa,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Swargate Metro
+Noida,Gaur City,10000,4 BHK,Furnished,Single Room,20000,Yes,Yes,Noida Sector 52 Metro
+Mumbai,Andheri West,25000,2 BHK,Furnished,Double Sharing,50000,No,Yes,Andheri Metro
+Pune,Kharadi,11000,2 BHK,Semi Furnished,Single Room,22000,Yes,Yes,Ramwadi Metro
+Chennai,OMR,24000,2 BHK,Furnished,Single Room,48000,Yes,Yes,Sholinganallur Metro
+Noida,Sector 151,15000,3 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 148 Metro
+Pune,Aundh,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Civil Court Metro
+Bengaluru,HSR Layout Sector 3,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,HSR Layout Metro
+Gurugram,Sector 85,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Millennium City Centre Metro
+Mumbai,Kopar Khairane,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Kopar Khairane Railway Station
+Ahmedabad,Ahmedabad,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Sabarmati Metro
+Pune,Navi Peth,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Garware College Metro
+Delhi,Nirman Vihar,10000,2 BHK,Furnished,Single Room,20000,Yes,Yes,Nirman Vihar Metro
+Hyderabad,Hyderabad,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,HITEC City Metro
+Gurugram,Sector 52,16500,2 BHK,Furnished,Single Room,20000,Yes,No,Huda City Centre Metro
+Noida,Greater Noida,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,Yes,Aqua Line Metro
+Gurugram,Sector 43,18000,2 BHK,Furnished,Single Room,18000,Yes,Yes,Huda City Centre Metro
+Chennai,Porur,7000,2 BHK,Semi Furnished,Double Sharing,14000,Yes,No,Porur Metro
+Delhi,CR Park,14000,2 BHK,Furnished,Single Room,28000,Yes,No,Kalkaji Mandir Metro
+Delhi,Safdarjung Enclave,20000,3 BHK,Furnished,Single Room,40000,Yes,Yes,AIIMS Metro
+Gurugram,Sector 21,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,IFFCO Chowk Metro
+Jaipur,Mansarovar,2500,1 RK,Semi Furnished,Double Sharing,2500,Yes,No,Mansarovar Metro
+Hyderabad,Bachupally,18000,3 BHK,Furnished,Single Room,36000,Yes,Yes,Miyapur Metro
+Pune,BHEL,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Lingampally Metro
+Bengaluru,HSR Layout,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,HSR Layout Metro
+Mumbai,Chembur,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Chembur Metro
+Hyderabad,Tolichowki,9500,3 BHK,Semi Furnished,Double Sharing,9500,Yes,No,Raidurg Metro
+Bengaluru,Halasuru,20000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Ulsoor Metro
+Gurugram,Sector 103,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Dwarka Expressway Metro
+Delhi,Connaught Place,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,No,Rajiv Chowk Metro
+Mumbai,Andheri East,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Chakala Metro
+Hyderabad,Kondapur,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Mumbai,Kandivali West,11000,2 BHK,Furnished,Double Sharing,33000,Yes,No,Kandivali Metro
+Mumbai,Santacruz East,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,No,Santacruz Metro
+Pune,SB Road,15000,2 BHK,Unfurnished,Single Room,30000,Yes,No,Shivajinagar Metro
+Chennai,Mylapore,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,RK Salai Metro
+Bengaluru,Seegehalli,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Whitefield Metro
+Bengaluru,JP Nagar,10000,2 BHK,Semi Furnished,Double Sharing,20000,Yes,No,RV Road Metro
+Bengaluru,Jayanagar,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Jayanagar Metro
+Noida,Greater Noida West,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Noida Sector 51 Metro
+Delhi,Lajpat Nagar,18000,2 BHK,Furnished,Single Room,36000,Yes,No,Lajpat Nagar Metro
+Chennai,Porur,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Porur Metro
+Bengaluru,Nagavara,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Nagavara Metro
+Bengaluru,Kodihalli,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Indiranagar Metro
+Gurugram,Sector 40,11000,2 BHK,Furnished,Single Room,11000,Yes,No,Huda City Centre Metro
+Bengaluru,Whitefield,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Whitefield Metro
+Hyderabad,Pragathi Nagar,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,No,JNTU Metro
+Hyderabad,Madhapur,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Dehradun,Dehradun,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,ISBT
+Delhi,Bali Nagar,18000,3 BHK,Furnished,Single Room,18000,Yes,No,Ramesh Nagar Metro
+Bengaluru,Bellandur,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Bellandur Metro
+Chennai,Karapakkam,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Sholinganallur Metro
+Bengaluru,HSR Layout,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,HSR Layout Metro
+Mumbai,Andheri West,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Versova Metro
+Chennai,Koyambedu,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Koyambedu Metro
+Chennai,Egattur,18000,3 BHK,Semi Furnished,Single Room,36000,Yes,Yes,SIPCOT Metro
+Gurugram,Sector 52,17000,3 BHK,Furnished,Single Room,17000,Yes,Yes,Sector 54 Chowk Metro
+Noida,Sector 70,14600,2 BHK,Furnished,Single Room,29200,Yes,Yes,Noida Sector 61 Metro
+Pune,Begumpet,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Begumpet Metro
+Bengaluru,Electronic City,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Electronic City Metro
+Gurugram,Sector 69,14000,2 BHK,Furnished,Single Room,14000,Yes,Yes,Sector 55-56 Metro
+Bengaluru,Kalyan Nagar,35000,3 BHK,Furnished,Single Room,70000,Yes,Yes,Nagavara Metro
+Chennai,Anna Nagar,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Anna Nagar East Metro
+Bengaluru,Doddanekundi,10800,3 BHK,Semi Furnished,Single Room,41000,Yes,No,Marathahalli Metro
+Mumbai,Tilak Nagar,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Chembur Metro
+Hyderabad,Madhapur,14000,2 BHK,Furnished,Single Room,28000,Yes,Yes,Raidurg Metro
+Mumbai,Govandi East,11000,3 BHK,Furnished,Double Sharing,25000,Yes,Yes,Chembur Metro
+Chennai,Guindy,8000,2 BHK,Semi Furnished,Double Sharing,16000,Yes,No,Guindy Metro
+Bengaluru,Nagawara,8000,2 BHK,Semi Furnished,Double Sharing,16000,Yes,No,Nagavara Metro
+Bengaluru,HSR Layout,11500,2 BHK,Semi Furnished,Single Room,30000,Yes,No,HSR Layout Metro
+Delhi,Mukherjee Nagar,15000,2 BHK,Furnished,Single Room,30000,Yes,No,Vishwa Vidyalaya Metro
+Chennai,Perungudi,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Perungudi Metro
+Chennai,Sholinganallur,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,SIPCOT Metro
+Hyderabad,Nallagandla,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Lingampally Metro
+Chennai,T Nagar,12000,3 BHK,Semi Furnished,Double Sharing,24000,Yes,No,Teynampet Metro
+Hyderabad,Nanakramguda,25000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Raidurg Metro
+Noida,Sector 98,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 137 Metro
+Jaipur,Raja Park,16000,3 BHK,Furnished,Single Room,32000,Yes,Yes,Gandhi Nagar Metro
+Mumbai,Seawoods,18000,3 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Seawoods Metro
+Bengaluru,Kadubeesanahalli,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Bellandur Metro
+Delhi,Rohini,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,Rohini East Metro
+Mumbai,Malad West,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Malad Metro
+Chennai,Guindy,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,No,Guindy Metro
+Noida,Sector 134,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Noida Sector 137 Metro
+Pune,Baner,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Balewadi Metro
+Pune,Magarpatta,12000,2 BHK,Semi Furnished,Double Sharing,24000,Yes,Yes,Hadapsar Metro
+Chennai,Pallavaram,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Pallavaram Metro
+Lucknow,Gomti Nagar,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Sachivalaya Metro
+Hyderabad,Kokapet,22000,2 BHK,Semi Furnished,Single Room,44000,Yes,Yes,Raidurg Metro
+Noida,Alpha 1,12000,2 BHK,Furnished,Single Room,12000,Yes,Yes,Knowledge Park Metro
+Pune,Baner,12000,3 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Balewadi Metro
+Bengaluru,Whitefield,19000,3 BHK,Furnished,Single Room,38000,Yes,Yes,Whitefield Metro
+Bengaluru,JP Nagar,30000,2 BHK,Furnished,Single Room,60000,Yes,Yes,RV Road Metro
+Mumbai,Belapur,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,CBD Belapur Metro
+Mumbai,Andheri West,25000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Andheri
+Gurugram,"Saket / Arjun Nagar, Gurugram",12000,1 BHK,Semi Furnished,Single Room,12000,Yes,No,HUDA City Centre
+Delhi,West Delhi,10000,4 BHK,Furnished,Single Room,10000,Yes,No,Rajouri Garden
+Mumbai,"Juinagar, Sanpada",8000,2 BHK,Semi Furnished,Single Room,16000,Yes,Yes,Juinagar
+Bengaluru,"Kalyan Nagar, HRBR Layout",15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Baiyappanahalli
+Bengaluru,"VG Layout, Jayanthi Nagar",10000,2 BHK,Furnished,Single Room,50000,Yes,Yes,Yeshwanthpur
+Bengaluru,Manyata Tech Park,13000,2 BHK,Semi Furnished,Single Room,26000,Yes,Yes,Nagawara
+Chennai,Mugalivakkam,6000,1 BHK,Furnished,Double Sharing,18000,Yes,No,Airport
+Mumbai,Vikhroli,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Vikhroli
+Bengaluru,Cessna Business Park,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Bellandur
+Noida,Ajnara Le Garden,10000,2 BHK,Semi Furnished,Single Room,8500,Yes,Yes,Noida Sector 52
+Bengaluru,BTM Layout,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,BTM Layout
+Hyderabad,Gachibowli,6000,3 BHK,Semi Furnished,Double Sharing,12000,Yes,Yes,Raidurg
+Gurugram,Sector 26,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,MG Road
+Noida,Jaypee Kosmos Sector 134,12000,3 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Noida Sector 137
+Hyderabad,Kukatpally,14500,3 BHK,Semi Furnished,Single Room,14500,Yes,No,KPHB Colony
+Chennai,Thoraipakkam,8000,2 BHK,Semi Furnished,Single Room,16000,Yes,Yes,Thiruvanmiyur
+Ahmedabad,Adani Pratham,8000,2 BHK,Semi Furnished,Single Room,16000,Yes,Yes,APMC
+Chennai,Guindy,5000,1 BHK,Semi Furnished,Double Sharing,10000,Yes,No,Guindy
+Noida,Pavilion Court Sector 128,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Noida Sector 137
+Mumbai,JP Decks Goregaon,75000,2 BHK,Unfurnished,Single Room,150000,Yes,Yes,Dindoshi
+Noida,Supertech Eco Village 1,8000,3 BHK,Furnished,Single Room,8000,Yes,Yes,Noida Sector 52
+Bengaluru,Jayanagar 4th Block,18000,2 BHK,Semi Furnished,Double Sharing,36000,Yes,Yes,Jayanagar
+Noida,Sector 45,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Botanical Garden
+Chennai,Kelambakkam,8000,2 BHK,Semi Furnished,Single Room,16000,Yes,No,Airport
+Bengaluru,Electronic City Phase 1,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Electronic City
+Ghaziabad,Saya Zenith Indirapuram,16500,2 BHK,Furnished,Single Room,16500,Yes,Yes,Vaishali
+Bengaluru,"Seetharam Palya, Hoodi",21000,2 BHK,Semi Furnished,Single Room,42000,Yes,Yes,Hoodi
+Noida,Sector 150,13000,2 BHK,Furnished,Single Room,13000,Yes,Yes,Knowledge Park II
+Pune,EON Free Zone Kharadi,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Ramwadi
+Mumbai,Ghansoli,7000,2 BHK,Semi Furnished,Double Sharing,14000,Yes,Yes,Ghansoli
+Bengaluru,Nikoo Homes 2 Bhartiya City,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Nagawara
+Bengaluru,Vidyaranyapura,19000,2 BHK,Furnished,Double Sharing,19000,Yes,Yes,Yeshwanthpur
+Kolkata,Sector V Bidhannagar,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Sector V
+Hyderabad,KPHB Kukatpally,5000,2 BHK,Semi Furnished,Double Sharing,10000,Yes,No,KPHB Colony
+Noida,Lotus Zing Sector 168,13500,3 BHK,Furnished,Single Room,27000,Yes,Yes,Noida Sector 142
+Bengaluru,Marathahalli,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Marathahalli
+Bengaluru,Malleshwaram,22000,2 BHK,Semi Furnished,Single Room,44000,Yes,Yes,Mantri Square
+Bengaluru,Sobha Dream Acres,26000,2 BHK,Furnished,Single Room,100000,Yes,Yes,Bellandur
+Hyderabad,Manikonda,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Raidurg Metro
+Mumbai,Andheri West,25000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,DN Nagar Metro
+Bengaluru,BTM Layout,12000,1 BHK,Furnished,Single Room,24000,Yes,Yes,BTM Layout Metro
+Bengaluru,"DS-MAX SPARKNEST, Chokkanahalli",15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Yelahanka Metro
+Hyderabad,Gachibowli Circle,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Raidurg Metro
+Noida,Sector 62,14000,1 BHK,Semi Furnished,Single Room,14000,Yes,Yes,Noida Electronic City Metro
+Mumbai,Kurla,28000,2 BHK,Furnished,Single Room,56000,Yes,Yes,Kurla Station
+Pune,Hinjewadi,15000,1 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Hinjewadi Metro
+Bengaluru,Marathahalli,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Kadubeesanahalli Metro
+Bengaluru,Suddaguntapalya,15000,2 BHK,Furnished,Single Room,30000,Yes,No,CV Raman Nagar Metro
+Bengaluru,Kundalahalli,15000,2 BHK,Furnished,Double Sharing,30000,Yes,Yes,Seetharam Palya Metro
+Bengaluru,Subramanyapura,12000,3 BHK,Furnished,Double Sharing,24000,Yes,Yes,JP Nagar Metro
+Mumbai,Kandivali East,18000,2 BHK,Semi Furnished,Single Room,36000,Yes,Yes,Kandivali Metro
+Bengaluru,Electronic City Phase II,5000,1 BHK,Semi Furnished,Double Sharing,10000,Yes,Yes,Electronic City Metro
+Kochi,Kakkanad,8000,1 BHK,Semi Furnished,Single Room,16000,Yes,Yes,Kakkanad Metro
+Mumbai,Bandra West,35000,2 BHK,Furnished,Single Room,70000,Yes,Yes,Bandra Station
+Mumbai,Ghansoli,7000,1 BHK,Unfurnished,Single Room,7000,Yes,No,Ghansoli Station
+Delhi,Greater Kailash,10000,1 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Kailash Colony Metro
+Hyderabad,Kondapur,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,HITEC City Metro
+Ghaziabad,Gaur City 2,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Noida Sector 52 Metro
+Bengaluru,Near Airport,10000,1 BHK,Furnished,Single Room,20000,Yes,Yes,Kempegowda Airport Metro
+Noida,Amrapali Dream Valley,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,Yes,Noida Sector 52 Metro
+Delhi,Malviya Nagar,13000,1 BHK,Furnished,Single Room,26000,Yes,Yes,Malviya Nagar Metro
+Mumbai,Mahim,25000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Mahim Junction
+Bengaluru,Kundalahalli,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Kundalahalli Metro
+Chennai,Nungambakkam,8000,1 BHK,Furnished,Single Room,16000,Yes,No,Nehru Park Metro
+Gurugram,Sector 52,18000,2 BHK,Furnished,Single Room,36000,Yes,Yes,Sector 53-54 Metro
+Bengaluru,Whitefield,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Whitefield Metro
+Pune,Balewadi,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,Yes,Balewadi Metro
+Mumbai,Lower Parel,23000,2 BHK,Furnished,Single Room,50000,No,Yes,Mahalaxmi Metro
+Chennai,Sholinganallur,10000,3 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Airport Metro
+Noida,Sector 137,15000,3 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Sector 137 Metro
+Pune,SB Road Model Colony,28000,2 BHK,Furnished,Single Room,60000,Yes,Yes,Shivajinagar Metro
+Mumbai,Borivali West IC Colony,11000,1 BHK,Semi Furnished,Double Sharing,22000,No,No,Borivali Metro
+Mumbai,Malad West,18000,2 BHK,Semi Furnished,Single Room,40000,No,Yes,Malad Metro
+Bengaluru,BTM Layout,12500,2 BHK,Semi Furnished,Single Room,30000,Yes,No,Silk Board Metro
+Chennai,Alandur,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,No,Alandur Metro
+Pune,Aundh,9500,3 BHK,Furnished,Single Room,9500,Yes,No,Vanaz Metro
+Bengaluru,Bilekahalli,9500,1 BHK,Furnished,Double Sharing,20000,Yes,Yes,BTM Layout Metro
+Mumbai,Bandra West,40000,2 BHK,Furnished,Single Room,80000,Yes,Yes,Bandra Metro
+Hyderabad,Kondapur,9000,2 BHK,Semi Furnished,Single Room,18000,No,Yes,Raidurg Metro
+Bengaluru,New BEL Road,7000,2 BHK,Semi Furnished,Double Sharing,15000,Yes,No,Yeshwanthpur Metro
+Bengaluru,JP Nagar Phase 6,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,JP Nagar Metro
+Noida,Sector 16,10000,2 BHK,Semi Furnished,Double Sharing,15000,No,No,Sector 16 Metro
+Mumbai,Andheri East,23000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Andheri Metro
+Hyderabad,Raghavendra Colony Kondapur,7000,1 BHK,Furnished,Single Room,7000,No,No,Raidurg Metro
+Gurugram,DLF Phase 3 U Block,6500,1 RK,Furnished,Single Room,13000,No,No,Micromax Moulsari Metro
+Gurugram,Sector 27,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,Huda City Centre Metro
+Hyderabad,Nanakramguda,23000,2 BHK,Furnished,Single Room,46000,Yes,Yes,Financial District Metro
+Pune,Hinjawadi Phase 2,11250,2 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Hinjawadi Metro
+Noida,Knowledge Park V,10000,4 BHK,Furnished,Single Room,18000,Yes,Yes,Pari Chowk Metro
+Hyderabad,Bandlaguda Jagir,12500,2 BHK,Semi Furnished,Single Room,25000,Yes,Yes,Mehdipatnam Metro
+Bengaluru,Haralur,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Hosa Road Metro
+Chennai,Arumbakkam,6000,2 BHK,Semi Furnished,Double Sharing,12000,No,No,Arumbakkam Metro
+Bengaluru,AECS Layout Brookefield,9000,3 BHK,Semi Furnished,Single Room,20000,Yes,Yes,Kundalahalli Metro
+Bengaluru,Yeshwanthpur,16000,2 BHK,Furnished,Single Room,32000,Yes,Yes,Yeshwanthpur Metro
+Hyderabad,Hyder Nagar,20000,3 BHK,Semi Furnished,Single Room,40000,Yes,Yes,KPHB Metro
+Chennai,Velachery,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,Velachery Metro
+Noida,Sector 78,22000,3 BHK,Semi Furnished,Single Room,44000,Yes,Yes,Sector 101 Metro
+Pune,Kharadi,13000,2 BHK,Furnished,Single Room,26000,Yes,Yes,Kalyani Nagar Metro
+Bengaluru,Mahadevapura,6000,2 BHK,Semi Furnished,Single Room,17000,Yes,No,Mahadevapura Metro
+Mumbai,Vikhroli West,9000,1 BHK,Semi Furnished,Double Sharing,20000,No,No,Vikhroli Metro
+Gurugram,Sushant Lok Phase 1,7500,1 RK,Furnished,Double Sharing,13000,No,No,Huda City Centre Metro
+Bengaluru,Battarahalli,20000,3 BHK,Furnished,Single Room,50000,Yes,Yes,KR Puram Metro
+Mumbai,Goregaon East,27000,2 BHK,Semi Furnished,Single Room,60000,Yes,Yes,Goregaon Metro
+Delhi,Malviya Nagar,14000,2 BHK,Semi Furnished,Single Room,28000,No,No,Malviya Nagar Metro
+Hyderabad,Gachibowli,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Raidurg Metro
+Ahmedabad,Science City,11000,2 BHK,Semi Furnished,Single Room,22000,Yes,Yes,Thaltej Metro
+Mumbai,Santacruz East,18000,2 BHK,Semi Furnished,Double Sharing,36000,No,No,Santacruz Metro
+Hyderabad,Madhapur,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Madhapur Metro
+Bengaluru,Whitefield,12000,2 BHK,Furnished,Single Room,25000,Yes,Yes,Whitefield Metro
+Noida,Sector 73,6000,2 BHK,Unfurnished,Single Room,6000,No,No,Sector 52 Metro
+Delhi,Shakti Nagar,15000,2 BHK,Semi Furnished,Single Room,30000,No,No,Pulbangash Metro
+Noida,Lotus Boulevard Sector 100,18000,3 BHK,Furnished,Single Room,36000,Yes,Yes,Sector 101 Metro
+Delhi,Malviya Nagar,6000,2 BHK,Furnished,Double Sharing,12000,No,No,Malviya Nagar Metro
+Mumbai,Dadar East,12000,1 BHK,Furnished,Single Room,24000,No,No,Dadar Metro
+Mumbai,Prabhadevi,9000,2 BHK,Semi Furnished,Double Sharing,18000,No,No,Prabhadevi Metro
+Hyderabad,Nanakramguda,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Financial District Metro
+Bengaluru,HSR Layout,20000,2 BHK,Semi Furnished,Single Room,40000,Yes,Yes,HSR Layout Metro
+Bengaluru,Marathahalli,9000,1 BHK,Furnished,Single Room,18000,Yes,No,Marathahalli Metro
+Bengaluru,Green Glen Layout Bellandur,20000,2 BHK,Furnished,Single Room,40000,Yes,Yes,Bellandur Metro
+Gurugram,Sector 112 Bajghera,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Sector 52 Metro
+Noida,Sector 76,16000,2 BHK,Semi Furnished,Single Room,32000,Yes,Yes,Sector 76 Metro
+Noida,Sector 51,9000,2 BHK,Semi Furnished,Single Room,18000,Yes,No,Sector 51 Metro
+Mumbai,Santacruz East,17000,2 BHK,Semi Furnished,Single Room,34000,No,No,Santacruz Metro
+Pune,Kharadi,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Kharadi Metro
+Bengaluru,Whitefield,14000,2 BHK,Furnished,Single Room,28000,Yes,Yes,Whitefield Metro
+Mumbai,Thane West,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Thane Metro
+Noida,Sector 62,14000,2 BHK,Semi Furnished,Single Room,28000,Yes,Yes,Sector 62 Metro
+Delhi,Kalkaji,6000,2 BHK,Semi Furnished,Double Sharing,12000,No,No,Kalkaji Metro
+Pune,Nanded City,7000,2 BHK,Semi Furnished,Single Room,14000,Yes,No,Sinhagad Metro
+Mumbai,Airoli,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Airoli Metro
+Chennai,Thoraipakkam,12000,2 BHK,Furnished,Single Room,24000,Yes,Yes,Thoraipakkam Metro
+Delhi,Rohini,10000,2 BHK,Semi Furnished,Single Room,20000,Yes,No,Rohini West Metro
+Bengaluru,BTM Layout,17000,2 BHK,Furnished,Single Room,40000,Yes,No,BTM Metro
+Hyderabad,Begumpet,8000,4 BHK,Furnished,Single Room,16000,Yes,No,Begumpet Metro
+Noida,Sector 76,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,Yes,Sector 76 Metro
+Chennai,Porur,15000,2 BHK,Semi Furnished,Single Room,30000,Yes,No,Porur Metro
+Bengaluru,Indiranagar,25000,2 BHK,Semi Furnished,Single Room,50000,Yes,Yes,Indiranagar Metro
+Gurugram,Sector 33,13000,3 BHK,Furnished,Single Room,26000,Yes,Yes,IFFCO Chowk Metro
+Mumbai,Kandivali West,7000,1 BHK,Furnished,Double Sharing,30000,No,No,Kandivali Metro
+Pune,Pashan,7500,1 BHK,Semi Furnished,Single Room,15000,Yes,No,Baner Metro
+Bengaluru,Sarjapur,30000,3 BHK,Furnished,Single Room,60000,Yes,Yes,Sarjapur Metro
+Bengaluru,Bellandur,22000,2 BHK,Furnished,Single Room,44000,Yes,Yes,Bellandur Metro
+Chennai,Vadapalani,12000,2 BHK,Semi Furnished,Single Room,24000,Yes,No,Vadapalani Metro
+Delhi,Pitampura,10000,2 BHK,Semi Furnished,Double Sharing,20000,Yes,No,Pitampura Metro
+Hyderabad,Madhapur,15000,2 BHK,Furnished,Single Room,30000,Yes,Yes,Madhapur Metro
+Pune,Baner,8000,2 BHK,Furnished,Single Room,16000,Yes,Yes,Baner Metro
+Delhi,Lajpat Nagar,40685,1 BHK,Unfurnished,Double Sharing,81370,No,Yes,Lajpat Nagar Metro
+Delhi,Lajpat Nagar,25064,1 BHK,Unfurnished,Double Sharing,50128,Yes,No,Lajpat Nagar Metro
+Chennai,T Nagar,29314,1 BHK,Furnished,Single Room,58628,No,No,Teynampet Metro
+Delhi,Rajouri Garden,10750,2 BHK,Semi Furnished,Single Room,21500,Yes,No,Rajouri Garden Metro
+Mumbai,Thane,41381,3 BHK,Unfurnished,Single Room,82762,No,No,Thane Metro
+Delhi,Rohini,31114,2 BHK,Unfurnished,Double Sharing,62228,Yes,Yes,Rohini West Metro
+Mumbai,Bandra West,28262,2 BHK,Unfurnished,Single Room,56524,Yes,Yes,Bandra Metro
+Delhi,Vasant Kunj,14502,2 BHK,Furnished,Single Room,29004,Yes,Yes,IGI Airport Metro
+Chennai,Guindy,20706,3 BHK,Furnished,Single Room,41412,Yes,Yes,Guindy Metro
+Bengaluru,BTM Layout,28940,2 BHK,Furnished,Double Sharing,57880,Yes,Yes,Silk Board Metro
+Hyderabad,Kondapur,44316,1 BHK,Semi Furnished,Single Room,88632,Yes,Yes,Kondapur Metro
+Delhi,Janakpuri,37056,3 BHK,Unfurnished,Single Room,74112,No,No,Janakpuri West Metro
+Bengaluru,Marathahalli,22379,2 BHK,Semi Furnished,Double Sharing,44758,Yes,No,KR Puram Metro
+Delhi,Vasant Kunj,13206,3 BHK,Unfurnished,Double Sharing,26412,No,Yes,IGI Airport Metro
+Delhi,Janakpuri,33745,1 BHK,Unfurnished,Double Sharing,67490,Yes,No,Janakpuri West Metro
+Mumbai,Bandra West,30366,1 BHK,Furnished,Double Sharing,60732,Yes,No,Bandra Metro
+Bengaluru,Yelahanka,18300,3 BHK,Furnished,Double Sharing,36600,Yes,No,Yelahanka Metro
+Chennai,Tambaram,21186,3 BHK,Semi Furnished,Double Sharing,42372,No,No,Tambaram Metro
+Delhi,Janakpuri,16858,1 BHK,Furnished,Double Sharing,33716,Yes,Yes,Janakpuri West Metro
+Chennai,T Nagar,27715,1 BHK,Unfurnished,Double Sharing,55430,No,No,Teynampet Metro
+Chennai,Anna Nagar,42871,2 BHK,Semi Furnished,Single Room,85742,No,No,Anna Nagar Tower Metro
+Chennai,Guindy,18594,1 BHK,Semi Furnished,Double Sharing,37188,No,No,Guindy Metro
+Bengaluru,Electronic City,9313,2 BHK,Furnished,Double Sharing,18626,Yes,Yes,Electronic City Metro
+Mumbai,Ghatkopar,42244,3 BHK,Furnished,Double Sharing,84488,Yes,Yes,Ghatkopar Metro
+Delhi,Saket,41811,2 BHK,Furnished,Double Sharing,83622,No,No,Saket Metro
+Hyderabad,Ameerpet,32860,3 BHK,Unfurnished,Single Room,65720,No,No,Ameerpet Metro
+Chennai,Velachery,28493,2 BHK,Unfurnished,Double Sharing,56986,Yes,Yes,Velachery Metro
+Bengaluru,Jayanagar,21835,2 BHK,Semi Furnished,Single Room,43670,Yes,No,Jayanagar Metro
+Delhi,Lajpat Nagar,41222,3 BHK,Unfurnished,Single Room,82444,No,Yes,Lajpat Nagar Metro
+Bengaluru,Jayanagar,25037,2 BHK,Semi Furnished,Double Sharing,50074,No,Yes,Jayanagar Metro
+Mumbai,Powai,43993,2 BHK,Semi Furnished,Double Sharing,87986,No,No,Saki Naka Metro
+Chennai,Tambaram,36354,1 BHK,Semi Furnished,Double Sharing,72708,Yes,Yes,Tambaram Metro
+Bengaluru,Electronic City,17137,2 BHK,Unfurnished,Double Sharing,34274,No,Yes,Electronic City Metro
+Bengaluru,Whitefield,15051,2 BHK,Furnished,Single Room,30102,Yes,Yes,Whitefield Metro
+Chennai,Velachery,37961,3 BHK,Semi Furnished,Double Sharing,75922,Yes,No,Velachery Metro
+Bengaluru,Electronic City,30977,3 BHK,Unfurnished,Double Sharing,61954,Yes,Yes,Electronic City Metro
+Mumbai,Malad,13691,2 BHK,Furnished,Single Room,27382,No,Yes,Malad Metro
+Delhi,Rajouri Garden,17830,1 BHK,Furnished,Double Sharing,35660,Yes,Yes,Rajouri Garden Metro
+Bengaluru,BTM Layout,25927,3 BHK,Unfurnished,Double Sharing,51854,Yes,Yes,Silk Board Metro
+Delhi,Rajouri Garden,10640,1 BHK,Semi Furnished,Single Room,21280,Yes,No,Rajouri Garden Metro
+Bengaluru,Indiranagar,13983,2 BHK,Furnished,Double Sharing,27966,No,Yes,Indiranagar Metro
+Bengaluru,Bellandur,9711,3 BHK,Furnished,Single Room,19422,Yes,Yes,Bellandur Metro
+Bengaluru,Jayanagar,39031,3 BHK,Semi Furnished,Double Sharing,78062,Yes,No,Jayanagar Metro
+Hyderabad,Madhapur,22052,2 BHK,Furnished,Single Room,44104,No,Yes,Madhapur Metro
+Delhi,Saket,13496,1 BHK,Semi Furnished,Double Sharing,26992,Yes,No,Saket Metro
+Bengaluru,Indiranagar,40267,1 BHK,Semi Furnished,Single Room,80534,No,Yes,Indiranagar Metro
+Delhi,Vasant Kunj,8910,1 BHK,Furnished,Double Sharing,17820,No,Yes,IGI Airport Metro
+Bengaluru,Yelahanka,17660,3 BHK,Semi Furnished,Single Room,35320,No,No,Yelahanka Metro
+Hyderabad,Madhapur,36039,2 BHK,Unfurnished,Single Room,72078,No,Yes,Madhapur Metro
+Chennai,Velachery,29470,1 BHK,Unfurnished,Double Sharing,58940,No,Yes,Velachery Metro
+Delhi,Saket,35736,2 BHK,Semi Furnished,Double Sharing,71472,No,Yes,Saket Metro
+Bengaluru,Bellandur,23464,2 BHK,Unfurnished,Double Sharing,46928,No,Yes,Bellandur Metro
+Chennai,Tambaram,44349,1 BHK,Semi Furnished,Single Room,88698,Yes,Yes,Tambaram Metro
+Hyderabad,Hitech City,31075,2 BHK,Semi Furnished,Single Room,62150,No,No,HITEC City Metro
+Hyderabad,Gachibowli,29152,2 BHK,Unfurnished,Double Sharing,58304,No,No,Raidurg Metro
+Mumbai,Thane,40513,1 BHK,Unfurnished,Double Sharing,81026,No,No,Thane Metro
+Mumbai,Powai,33774,2 BHK,Semi Furnished,Double Sharing,67548,Yes,Yes,Saki Naka Metro
+Delhi,Vasant Kunj,21756,3 BHK,Unfurnished,Double Sharing,43512,No,Yes,IGI Airport Metro
+Hyderabad,Secunderabad,43144,2 BHK,Unfurnished,Double Sharing,86288,Yes,No,Secunderabad East Metro
+Delhi,Lajpat Nagar,16611,2 BHK,Unfurnished,Single Room,33222,No,No,Lajpat Nagar Metro
+Hyderabad,Ameerpet,25797,1 BHK,Furnished,Single Room,51594,No,No,Ameerpet Metro
+Delhi,Rajouri Garden,31082,2 BHK,Unfurnished,Single Room,62164,Yes,No,Rajouri Garden Metro
+Mumbai,Thane,8465,2 BHK,Semi Furnished,Single Room,16930,Yes,Yes,Thane Metro
+Bengaluru,Bellandur,43285,2 BHK,Furnished,Double Sharing,86570,No,Yes,Bellandur Metro
+Mumbai,Ghatkopar,24535,1 BHK,Furnished,Single Room,49070,Yes,No,Ghatkopar Metro
+Mumbai,Chembur,34925,2 BHK,Unfurnished,Single Room,69850,No,No,Chembur Metro
+Chennai,Anna Nagar,31442,2 BHK,Semi Furnished,Double Sharing,62884,Yes,Yes,Anna Nagar Tower Metro
+Bengaluru,Marathahalli,37945,1 BHK,Unfurnished,Double Sharing,75890,No,No,KR Puram Metro
+Chennai,Guindy,17524,1 BHK,Unfurnished,Single Room,35048,Yes,Yes,Guindy Metro
+Bengaluru,Whitefield,19261,3 BHK,Furnished,Single Room,38522,Yes,No,Whitefield Metro
+Chennai,Adyar,8146,2 BHK,Unfurnished,Double Sharing,16292,Yes,Yes,Adyar Metro
+Bengaluru,Bellandur,15459,1 BHK,Unfurnished,Double Sharing,30918,Yes,Yes,Bellandur Metro
+Delhi,Dwarka,10487,1 BHK,Semi Furnished,Double Sharing,20974,No,Yes,Dwarka Sector 21 Metro
+Bengaluru,BTM Layout,29659,3 BHK,Unfurnished,Single Room,59318,No,No,Silk Board Metro
+Chennai,OMR,17762,3 BHK,Semi Furnished,Single Room,35524,Yes,Yes,Thoraipakkam Metro
+Delhi,Saket,29654,2 BHK,Furnished,Double Sharing,59308,Yes,Yes,Saket Metro
+Hyderabad,Kukatpally,28321,3 BHK,Semi Furnished,Single Room,56642,Yes,No,Kukatpally Metro
+Delhi,Rajouri Garden,15717,2 BHK,Furnished,Double Sharing,31434,No,Yes,Rajouri Garden Metro
+Mumbai,Powai,32513,1 BHK,Unfurnished,Double Sharing,65026,Yes,Yes,Saki Naka Metro
+Hyderabad,Secunderabad,32133,2 BHK,Unfurnished,Double Sharing,64266,Yes,Yes,Secunderabad East Metro
+Hyderabad,Secunderabad,44310,1 BHK,Furnished,Double Sharing,88620,Yes,No,Secunderabad East Metro
+Mumbai,Lower Parel,31831,2 BHK,Semi Furnished,Double Sharing,63662,Yes,Yes,Lower Parel Metro
+Hyderabad,Ameerpet,23836,2 BHK,Furnished,Single Room,47672,No,Yes,Ameerpet Metro
+Bengaluru,Marathahalli,13618,1 BHK,Furnished,Single Room,27236,Yes,Yes,KR Puram Metro
+Chennai,T Nagar,20910,3 BHK,Semi Furnished,Single Room,41820,Yes,No,Teynampet Metro
+Chennai,Guindy,12890,3 BHK,Furnished,Single Room,25780,No,No,Guindy Metro
+Chennai,Porur,27100,1 BHK,Unfurnished,Single Room,54200,No,Yes,Porur Metro
+Mumbai,Lower Parel,41878,3 BHK,Furnished,Double Sharing,83756,Yes,Yes,Lower Parel Metro
+Bengaluru,BTM Layout,13681,1 BHK,Semi Furnished,Single Room,27362,Yes,Yes,Silk Board Metro
+Bengaluru,BTM Layout,10276,3 BHK,Semi Furnished,Single Room,20552,Yes,Yes,Silk Board Metro
+Hyderabad,Hitech City,27181,2 BHK,Semi Furnished,Double Sharing,54362,No,No,HITEC City Metro
+Mumbai,Ghatkopar,16284,3 BHK,Semi Furnished,Double Sharing,32568,Yes,Yes,Ghatkopar Metro
+Bengaluru,Bellandur,15682,1 BHK,Semi Furnished,Double Sharing,31364,No,Yes,Bellandur Metro
+Bengaluru,Marathahalli,14063,3 BHK,Semi Furnished,Double Sharing,28126,No,No,KR Puram Metro
+Mumbai,Andheri West,9449,3 BHK,Unfurnished,Single Room,18898,No,Yes,DN Nagar Metro
+Chennai,Adyar,9101,2 BHK,Unfurnished,Single Room,18202,Yes,No,Adyar Metro
+Mumbai,Malad,25040,2 BHK,Unfurnished,Double Sharing,50080,No,No,Malad Metro
+Bengaluru,Indiranagar,8598,2 BHK,Furnished,Double Sharing,17196,Yes,No,Indiranagar Metro
+Bengaluru,Whitefield,18528,1 BHK,Unfurnished,Single Room,37056,No,No,Whitefield Metro
+Mumbai,Chembur,44062,2 BHK,Unfurnished,Double Sharing,88124,Yes,Yes,Chembur Metro
+Ahmedabad,Navrangpura,39168,2 BHK,Unfurnished,Single Room,78336,Yes,Yes,Navrangpura Metro
+Kolkata,Behala,15672,2 BHK,Unfurnished,Double Sharing,31344,No,No,Behala Metro
+Ahmedabad,Maninagar,9025,1 BHK,Unfurnished,Double Sharing,18050,Yes,Yes,Maninagar Metro
+Noida,Sector 50,15111,2 BHK,Unfurnished,Single Room,30222,No,No,Sector 50 Metro
+Ahmedabad,Sola,49177,1 BHK,Unfurnished,Single Room,98354,No,Yes,Thaltej Metro
+Kolkata,Tollygunge,16028,2 BHK,Furnished,Double Sharing,48084,No,No,Mahanayak Uttam Kumar Metro
+Noida,Sector 150,24844,1 BHK,Furnished,Single Room,49688,No,No,Sector 148 Metro
+Kolkata,Dum Dum,31306,3 BHK,Furnished,Double Sharing,62612,Yes,Yes,Dum Dum Metro
+Ahmedabad,Sola,47121,3 BHK,Furnished,Double Sharing,141363,No,Yes,Thaltej Metro
+Gurugram,Sector 29,44370,1 BHK,Semi Furnished,Double Sharing,88740,No,No,IFFCO Chowk Metro
+Noida,Sector 76,12512,1 BHK,Semi Furnished,Single Room,37536,Yes,No,Sector 76 Metro
+Noida,Sector 50,43859,2 BHK,Unfurnished,Single Room,131577,Yes,No,Sector 50 Metro
+Ahmedabad,Gota,26673,2 BHK,Semi Furnished,Single Room,80019,Yes,Yes,Gota Metro
+Noida,Sector 78,48998,2 BHK,Semi Furnished,Single Room,97996,No,Yes,Sector 78 Metro
+Pune,Hinjewadi,42273,3 BHK,Semi Furnished,Single Room,84546,Yes,No,Hinjewadi Metro
+Noida,Sector 62,41606,2 BHK,Furnished,Single Room,83212,Yes,Yes,Noida Electronic City Metro
+Noida,Sector 78,38392,3 BHK,Semi Furnished,Double Sharing,115176,Yes,No,Sector 78 Metro
+Noida,Sector 50,31321,2 BHK,Unfurnished,Double Sharing,62642,No,Yes,Sector 50 Metro
+Pune,Viman Nagar,48205,1 BHK,Unfurnished,Single Room,144615,Yes,Yes,Ramwadi Metro
+Kolkata,New Town,13600,1 BHK,Furnished,Double Sharing,40800,No,No,New Town Metro
+Kolkata,Tollygunge,22991,2 BHK,Semi Furnished,Double Sharing,45982,No,Yes,Mahanayak Uttam Kumar Metro
+Gurugram,Golf Course Road,37762,3 BHK,Furnished,Double Sharing,75524,No,No,Sector 42-43 Metro
+Kolkata,New Town,36786,3 BHK,Semi Furnished,Single Room,73572,No,Yes,New Town Metro
+Kolkata,Garia,17914,2 BHK,Furnished,Double Sharing,35828,Yes,Yes,Kavi Nazrul Metro
+Noida,Sector 137,30707,1 BHK,Semi Furnished,Single Room,92121,Yes,Yes,Sector 137 Metro
+Noida,Sector 150,39152,3 BHK,Unfurnished,Single Room,117456,No,Yes,Sector 148 Metro
+Pune,Magarpatta,12978,1 BHK,Furnished,Double Sharing,25956,No,Yes,Magarpatta Metro
+Pune,Baner,46705,2 BHK,Unfurnished,Single Room,93410,No,No,Baner Metro
+Gurugram,DLF Phase 2,49308,3 BHK,Unfurnished,Double Sharing,147924,Yes,Yes,MG Road Metro
+Pune,Aundh,26030,3 BHK,Semi Furnished,Double Sharing,52060,No,Yes,Aundh Metro
+Gurugram,Sector 56,36093,3 BHK,Unfurnished,Single Room,108279,No,No,Sector 55-56 Metro
+Kolkata,Salt Lake,46620,3 BHK,Unfurnished,Double Sharing,139860,No,No,Salt Lake Sector V Metro
+Pune,Aundh,37768,3 BHK,Unfurnished,Double Sharing,113304,No,Yes,Aundh Metro
+Noida,Sector 18,34123,3 BHK,Furnished,Single Room,68246,No,No,Noida Sector 18 Metro
+Pune,Baner,41343,1 BHK,Furnished,Single Room,82686,No,No,Baner Metro
+Ahmedabad,Maninagar,25059,2 BHK,Unfurnished,Double Sharing,75177,Yes,No,Maninagar Metro
+Noida,Sector 150,45344,2 BHK,Unfurnished,Double Sharing,90688,Yes,No,Sector 148 Metro
+Noida,Sector 76,41466,2 BHK,Unfurnished,Double Sharing,82932,Yes,Yes,Sector 76 Metro
+Ahmedabad,Gota,15982,1 BHK,Semi Furnished,Single Room,47946,Yes,No,Gota Metro
+Ahmedabad,Chandkheda,13365,1 BHK,Semi Furnished,Double Sharing,26730,Yes,No,Motera Metro
+Gurugram,DLF Phase 2,39086,1 BHK,Unfurnished,Single Room,117258,Yes,Yes,MG Road Metro
+Ahmedabad,Satellite,42048,3 BHK,Semi Furnished,Single Room,84096,Yes,No,Satellite Metro
+Ahmedabad,Navrangpura,35617,3 BHK,Semi Furnished,Single Room,106851,Yes,Yes,Navrangpura Metro
+Ahmedabad,Sola,35201,2 BHK,Furnished,Double Sharing,105603,No,No,Thaltej Metro
+Pune,Hadapsar,11588,1 BHK,Furnished,Double Sharing,23176,Yes,No,Hadapsar Metro
+Noida,Sector 150,17015,2 BHK,Furnished,Single Room,34030,Yes,Yes,Sector 148 Metro
+Pune,Baner,46478,3 BHK,Unfurnished,Single Room,139434,No,No,Baner Metro
+Pune,Aundh,39803,2 BHK,Unfurnished,Double Sharing,119409,Yes,No,Aundh Metro
+Pune,Viman Nagar,21028,3 BHK,Unfurnished,Single Room,42056,No,Yes,Ramwadi Metro
+Gurugram,DLF Phase 2,41464,1 BHK,Furnished,Double Sharing,82928,No,Yes,MG Road Metro
+Kolkata,Salt Lake,40146,3 BHK,Semi Furnished,Single Room,80292,No,No,Salt Lake Sector V Metro
+Gurugram,Palam Vihar,22604,2 BHK,Furnished,Single Room,45208,No,Yes,Palam Vihar Metro
+Pune,Aundh,14978,1 BHK,Unfurnished,Single Room,44934,No,No,Aundh Metro
+Gurugram,Sohna Road,10026,1 BHK,Unfurnished,Single Room,30078,Yes,No,Huda City Centre Metro
+Ahmedabad,Chandkheda,26917,2 BHK,Unfurnished,Single Room,53834,No,No,Motera Metro
+Noida,Sector 93A,35145,2 BHK,Unfurnished,Double Sharing,105435,No,Yes,Sector 93A Metro
+Pune,Hadapsar,41942,1 BHK,Semi Furnished,Single Room,125826,No,Yes,Hadapsar Metro
+Kolkata,Tollygunge,49336,1 BHK,Semi Furnished,Double Sharing,98672,Yes,Yes,Mahanayak Uttam Kumar Metro
+Pune,Baner,28312,2 BHK,Unfurnished,Single Room,84936,No,No,Baner Metro
+Pune,Hinjewadi,14997,3 BHK,Semi Furnished,Single Room,29994,Yes,No,Hinjewadi Metro
+Kolkata,Behala,31997,3 BHK,Furnished,Single Room,63994,Yes,No,Behala Metro
+Ahmedabad,Prahlad Nagar,20851,3 BHK,Furnished,Double Sharing,62553,Yes,Yes,Vastrapur Metro
+Pune,Kharadi,30901,3 BHK,Semi Furnished,Double Sharing,61802,Yes,Yes,Kharadi Metro
+Gurugram,DLF Phase 1,11118,2 BHK,Unfurnished,Double Sharing,22236,No,Yes,Sikanderpur Metro
+Pune,Magarpatta,23339,2 BHK,Unfurnished,Double Sharing,46678,No,No,Magarpatta Metro
+Ahmedabad,Chandkheda,42800,2 BHK,Semi Furnished,Double Sharing,128400,Yes,Yes,Motera Metro
+Kolkata,New Town,28385,3 BHK,Semi Furnished,Double Sharing,85155,Yes,Yes,New Town Metro
+Gurugram,DLF Phase 3,40489,2 BHK,Furnished,Double Sharing,80978,Yes,No,Cyber City Metro
+Pune,Wakad,16491,1 BHK,Unfurnished,Double Sharing,49473,No,No,Wakad Metro
+Gurugram,DLF Phase 1,17452,3 BHK,Unfurnished,Single Room,34904,Yes,Yes,Sikanderpur Metro
+Noida,Sector 150,46020,1 BHK,Furnished,Double Sharing,92040,No,No,Sector 148 Metro
+Pune,Magarpatta,13694,2 BHK,Semi Furnished,Single Room,41082,No,No,Magarpatta Metro
+Ahmedabad,Sola,32500,3 BHK,Semi Furnished,Double Sharing,97500,Yes,No,Thaltej Metro
+Gurugram,DLF Phase 1,41318,2 BHK,Unfurnished,Single Room,123954,No,Yes,Sikanderpur Metro
+Ahmedabad,Gota,10522,2 BHK,Furnished,Double Sharing,31566,Yes,No,Gota Metro
+Pune,Baner,33970,3 BHK,Unfurnished,Single Room,101910,Yes,Yes,Baner Metro
+Kolkata,Dum Dum,26528,1 BHK,Semi Furnished,Single Room,79584,No,Yes,Dum Dum Metro
+Noida,Sector 78,32961,1 BHK,Semi Furnished,Double Sharing,98883,No,No,Sector 78 Metro
+Gurugram,Sohna Road,21956,2 BHK,Unfurnished,Double Sharing,65868,Yes,No,Huda City Centre Metro
+Noida,Sector 62,46850,3 BHK,Semi Furnished,Double Sharing,140550,No,Yes,Noida Electronic City Metro
+Ahmedabad,Navrangpura,19817,3 BHK,Unfurnished,Single Room,59451,Yes,No,Navrangpura Metro
+Noida,Sector 62,18744,3 BHK,Unfurnished,Double Sharing,37488,No,No,Noida Electronic City Metro
+Kolkata,Salt Lake,10326,3 BHK,Unfurnished,Double Sharing,30978,No,Yes,Salt Lake Sector V Metro
+Pune,Kharadi,29478,3 BHK,Unfurnished,Single Room,58956,Yes,No,Kharadi Metro
+Pune,Hadapsar,35241,1 BHK,Unfurnished,Double Sharing,70482,No,Yes,Hadapsar Metro
+Gurugram,Sector 56,36121,1 BHK,Furnished,Single Room,108363,No,No,Sector 55-56 Metro
+Pune,Kharadi,22676,2 BHK,Furnished,Double Sharing,45352,Yes,Yes,Kharadi Metro
+Ahmedabad,Satellite,41216,2 BHK,Furnished,Double Sharing,123648,No,No,Satellite Metro
+Ahmedabad,Gota,27113,1 BHK,Unfurnished,Double Sharing,81339,Yes,Yes,Gota Metro
+Pune,Aundh,11584,1 BHK,Furnished,Single Room,34752,Yes,No,Aundh Metro
+Kolkata,Tollygunge,36788,2 BHK,Furnished,Single Room,110364,No,No,Mahanayak Uttam Kumar Metro
+Gurugram,Sector 56,15624,2 BHK,Unfurnished,Single Room,46872,No,Yes,Sector 55-56 Metro
+Noida,Sector 78,41491,3 BHK,Semi Furnished,Double Sharing,82982,No,Yes,Sector 78 Metro
+Kolkata,Park Street,41214,2 BHK,Semi Furnished,Single Room,123642,No,No,Park Street Metro
+Kolkata,Tollygunge,11555,3 BHK,Furnished,Single Room,34665,No,No,Mahanayak Uttam Kumar Metro
+Ahmedabad,Sola,29935,2 BHK,Semi Furnished,Single Room,59870,No,Yes,Thaltej Metro
+Ahmedabad,Maninagar,30171,2 BHK,Semi Furnished,Single Room,90513,No,Yes,Maninagar Metro
+Gurugram,Sector 29,29736,3 BHK,Unfurnished,Double Sharing,59472,Yes,Yes,IFFCO Chowk Metro
+Gurugram,DLF Phase 2,23959,1 BHK,Semi Furnished,Double Sharing,71877,Yes,No,MG Road Metro
+Ahmedabad,Prahlad Nagar,46714,2 BHK,Semi Furnished,Single Room,93428,No,Yes,Vastrapur Metro
+Lucknow,Indira Nagar,56338,2 BHK,Semi Furnished,Single Room,225352,No,Yes,Indira Nagar Metro
+Chennai,Mylapore,52529,1 BHK,Unfurnished,Single Room,105058,Yes,Yes,Mylapore Metro
+Lucknow,Charbagh,84961,2 BHK,Unfurnished,Single Room,254883,No,Yes,Charbagh Metro
+Kochi,Kakkanad,83824,2 BHK,Unfurnished,Double Sharing,251472,Yes,No,Kakkanad Metro
+Lucknow,Alambagh,88608,1 BHK,Unfurnished,Single Room,265824,Yes,Yes,Alambagh Metro
+Kochi,Kakkanad,52742,1 BHK,Unfurnished,Double Sharing,158226,Yes,Yes,Kakkanad Metro
+Chennai,Egmore,55187,2 BHK,Semi Furnished,Single Room,220748,No,No,Egmore Metro
+Kochi,Aluva,64175,3 BHK,Semi Furnished,Single Room,128350,Yes,Yes,Aluva Metro
+Chennai,Sholinganallur,63104,1 BHK,Unfurnished,Double Sharing,126208,Yes,Yes,Sholinganallur Metro
+Chennai,Perungudi,66438,1 BHK,Semi Furnished,Double Sharing,199314,Yes,Yes,Perungudi Metro
+Jaipur,C Scheme,71956,1 BHK,Semi Furnished,Single Room,143912,No,No,Civil Lines Metro
+Lucknow,Charbagh,74969,2 BHK,Semi Furnished,Single Room,149938,Yes,Yes,Charbagh Metro
+Jaipur,Jagatpura,84421,1 BHK,Semi Furnished,Single Room,337684,No,Yes,Jagatpura Metro
+Jaipur,Tonk Road,88442,3 BHK,Furnished,Double Sharing,265326,Yes,No,Tonk Road Metro
+Chennai,Perungudi,89370,3 BHK,Unfurnished,Single Room,268110,No,No,Perungudi Metro
+Chennai,Chromepet,58244,3 BHK,Furnished,Double Sharing,116488,No,No,Chromepet Metro
+Lucknow,Mahanagar,57745,1 BHK,Unfurnished,Double Sharing,173235,No,Yes,Mahanagar Metro
+Chennai,Sholinganallur,65069,2 BHK,Semi Furnished,Single Room,195207,No,No,Sholinganallur Metro
+Lucknow,Gomti Nagar,55057,2 BHK,Unfurnished,Double Sharing,220228,Yes,Yes,Indira Nagar Metro
+Jaipur,Raja Park,81677,1 BHK,Unfurnished,Single Room,245031,Yes,Yes,Raja Park Metro
+Chennai,Kodambakkam,68315,2 BHK,Unfurnished,Double Sharing,273260,Yes,No,Kodambakkam Metro
+Jaipur,Tonk Road,71666,1 BHK,Semi Furnished,Single Room,214998,No,No,Tonk Road Metro
+Lucknow,Mahanagar,86216,2 BHK,Furnished,Single Room,172432,No,Yes,Mahanagar Metro
+Jaipur,Bani Park,86957,3 BHK,Unfurnished,Double Sharing,347828,No,Yes,Sindhi Camp Metro
+Chennai,Kodambakkam,65064,3 BHK,Furnished,Single Room,260256,Yes,No,Kodambakkam Metro
+Chennai,Nungambakkam,81895,3 BHK,Furnished,Single Room,245685,No,Yes,Nungambakkam Metro
+Jaipur,Tonk Road,76039,1 BHK,Unfurnished,Single Room,304156,Yes,No,Tonk Road Metro
+Jaipur,Jagatpura,80063,3 BHK,Furnished,Single Room,160126,Yes,No,Jagatpura Metro
+Chennai,Mylapore,64269,3 BHK,Unfurnished,Double Sharing,257076,Yes,Yes,Mylapore Metro
+Jaipur,Tonk Road,85604,2 BHK,Unfurnished,Double Sharing,256812,No,Yes,Tonk Road Metro
+Lucknow,Alambagh,73056,2 BHK,Furnished,Single Room,292224,No,No,Alambagh Metro
+Lucknow,Gomti Nagar,70703,1 BHK,Unfurnished,Double Sharing,282812,No,Yes,Indira Nagar Metro
+Kochi,Thrippunithura,85920,3 BHK,Semi Furnished,Double Sharing,171840,Yes,No,Thrippunithura Metro
+Kochi,Kakkanad,63257,2 BHK,Furnished,Double Sharing,189771,Yes,No,Kakkanad Metro
+Jaipur,Mansarovar,81343,1 BHK,Furnished,Double Sharing,244029,No,Yes,Mansarovar Metro
+Jaipur,Tonk Road,88247,1 BHK,Furnished,Double Sharing,264741,No,No,Tonk Road Metro
+Jaipur,Tonk Road,71172,3 BHK,Semi Furnished,Single Room,284688,Yes,Yes,Tonk Road Metro
+Jaipur,Jagatpura,58842,3 BHK,Semi Furnished,Single Room,235368,Yes,No,Jagatpura Metro
+Kochi,Thrippunithura,88585,2 BHK,Semi Furnished,Double Sharing,265755,No,No,Thrippunithura Metro
+Jaipur,Tonk Road,70226,2 BHK,Furnished,Double Sharing,280904,No,Yes,Tonk Road Metro
+Lucknow,Indira Nagar,60582,3 BHK,Semi Furnished,Double Sharing,242328,No,Yes,Indira Nagar Metro
+Lucknow,Gomti Nagar,87703,3 BHK,Unfurnished,Double Sharing,263109,Yes,No,Indira Nagar Metro
+Lucknow,Alambagh,57293,2 BHK,Furnished,Double Sharing,229172,No,Yes,Alambagh Metro
+Kochi,Thrippunithura,61516,1 BHK,Unfurnished,Single Room,246064,Yes,Yes,Thrippunithura Metro
+Lucknow,Alambagh,61416,1 BHK,Furnished,Single Room,184248,No,No,Alambagh Metro
+Lucknow,Hazratganj,53945,3 BHK,Furnished,Double Sharing,161835,Yes,Yes,Hazratganj Metro
+Jaipur,Raja Park,70783,3 BHK,Furnished,Double Sharing,283132,Yes,Yes,Raja Park Metro
+Jaipur,Bani Park,86892,3 BHK,Unfurnished,Single Room,260676,Yes,Yes,Sindhi Camp Metro
+Lucknow,Alambagh,68605,1 BHK,Unfurnished,Double Sharing,137210,Yes,Yes,Alambagh Metro
+Kochi,Kakkanad,60185,2 BHK,Furnished,Single Room,120370,Yes,Yes,Kakkanad Metro
+Chennai,Egmore,60581,2 BHK,Semi Furnished,Double Sharing,242324,No,No,Egmore Metro
+Jaipur,C Scheme,61056,2 BHK,Unfurnished,Single Room,244224,No,No,Civil Lines Metro
+Kochi,Kakkanad,74309,2 BHK,Furnished,Single Room,148618,Yes,Yes,Kakkanad Metro
+Lucknow,Vikas Nagar,84686,2 BHK,Unfurnished,Double Sharing,169372,No,Yes,Vikas Nagar Metro
+Jaipur,Vaishali Nagar,86565,3 BHK,Unfurnished,Double Sharing,346260,Yes,Yes,Vaishali Metro
+Kochi,Vyttila,59415,2 BHK,Furnished,Single Room,178245,No,No,Vyttila Metro
+Lucknow,Mahanagar,56835,1 BHK,Semi Furnished,Double Sharing,113670,Yes,No,Mahanagar Metro
+Kochi,Kaloor,82741,2 BHK,Unfurnished,Single Room,248223,No,No,Kaloor Metro
+Chennai,Chromepet,81486,2 BHK,Semi Furnished,Double Sharing,325944,Yes,Yes,Chromepet Metro
+Lucknow,Mahanagar,52653,1 BHK,Semi Furnished,Single Room,157959,No,No,Mahanagar Metro
+Lucknow,Mahanagar,79013,2 BHK,Unfurnished,Single Room,158026,Yes,Yes,Mahanagar Metro
+Lucknow,Vikas Nagar,76321,1 BHK,Unfurnished,Double Sharing,305284,No,Yes,Vikas Nagar Metro
+Kochi,Marine Drive,65365,3 BHK,Unfurnished,Double Sharing,196095,Yes,No,Maharaja's Metro
+Jaipur,Tonk Road,52800,2 BHK,Furnished,Double Sharing,211200,No,No,Tonk Road Metro
+Jaipur,Raja Park,83974,3 BHK,Furnished,Double Sharing,251922,No,No,Raja Park Metro
+Kochi,Kakkanad,79875,1 BHK,Semi Furnished,Double Sharing,319500,No,Yes,Kakkanad Metro
+Kochi,Vyttila,83761,2 BHK,Unfurnished,Double Sharing,167522,Yes,Yes,Vyttila Metro
+Lucknow,Vikas Nagar,78447,2 BHK,Furnished,Double Sharing,313788,Yes,No,Vikas Nagar Metro
+Chennai,Sholinganallur,65500,3 BHK,Unfurnished,Double Sharing,262000,Yes,Yes,Sholinganallur Metro
+Lucknow,Alambagh,66086,1 BHK,Unfurnished,Double Sharing,264344,Yes,Yes,Alambagh Metro
+Chennai,Chromepet,77981,1 BHK,Furnished,Single Room,233943,Yes,No,Chromepet Metro
+Chennai,Kodambakkam,60613,3 BHK,Semi Furnished,Double Sharing,181839,Yes,Yes,Kodambakkam Metro
+Jaipur,Jagatpura,64197,2 BHK,Furnished,Double Sharing,128394,No,No,Jagatpura Metro
+Kochi,Thrippunithura,53383,3 BHK,Unfurnished,Single Room,106766,Yes,Yes,Thrippunithura Metro
+Kochi,Aluva,69053,2 BHK,Unfurnished,Double Sharing,207159,Yes,Yes,Aluva Metro
+Lucknow,Gomti Nagar,67800,3 BHK,Unfurnished,Single Room,135600,No,No,Indira Nagar Metro
+Chennai,Mylapore,64591,3 BHK,Semi Furnished,Double Sharing,193773,No,Yes,Mylapore Metro
+Chennai,Chromepet,82591,1 BHK,Furnished,Single Room,165182,No,No,Chromepet Metro
